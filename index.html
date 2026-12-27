@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soundprint (beta): your listening history as a story you play</title>
+<meta name="description" content="Turn your Spotify listening history into a playable story. Beta: testing ongoing. Your files stay on your device.">
+<meta name="theme-color" content="#FF5A36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FF5A36'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2314110F' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bricolage-grotesque@6.0.1/latin-800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-mono@6.0.1/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-mono@6.0.1/latin-700.css">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #FF5A36; color: #14110F; font: 400 16px/1.55 "Space Mono", ui-monospace, monospace; padding: 24px 20px 48px; }
+  main { max-width: 640px; margin: 0 auto; display: grid; gap: 28px; }
+  h1, h2, .btn { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; letter-spacing: -.03em; }
+  h1 { font-size: clamp(44px, 14vw, 96px); line-height: .95; text-shadow: 3px 3px 0 #FF9CCB, -2px -1px 0 #2F3FD9; }
+  h2 { font-size: 26px; margin-bottom: 8px; }
+  .beta { justify-self: start; background: #14110F; color: #FF5A36; font-weight: 700; padding: 6px 12px; }
+  .lede { font: 800 clamp(22px, 5.5vw, 30px)/1.2 "Bricolage Grotesque", system-ui, sans-serif; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; font-size: 19px; text-decoration: none; background: #14110F; color: #F3EBDD; box-shadow: 5px 5px 0 #FF9CCB; }
+  .btn.plain { background: transparent; color: #14110F; box-shadow: inset 0 0 0 3px #14110F; }
+  .btn:focus-visible { outline: 4px solid #F3EBDD; outline-offset: 3px; }
+  section { background: #F3EBDD; padding: 22px; box-shadow: 8px 8px 0 #14110F; }
+  ol, ul { padding-left: 22px; display: grid; gap: 6px; }
+  footer { font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="beta">BETA · testing ongoing</p>
+  <h1>Soundprint</h1>
+  <p class="lede">Your listening history, as a story you play. Guess it, scratch it, flip it, keep the print.</p>
+  <div class="actions">
+    <a class="btn" href="play.html">Try the sample story</a>
+    <a class="btn plain" href="play.html?upload">Use my own data</a>
+  </div>
+
+  <section>
+    <h2>Use your own data</h2>
+    <ol>
+      <li>On Spotify's account privacy page, request <b>Extended streaming history</b>.</li>
+      <li>Wait for the email. Spotify says it can take up to 30 days.</li>
+      <li>Add the zip here, unchanged.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Your data stays with you</h2>
+    <p>Your files are read in your browser. They are not uploaded or saved, and reloading the page clears them. The page downloads its fonts and calculator from jsDelivr.</p>
+  </section>
+
+  <section>
+    <h2>What beta means</h2>
+    <ul>
+      <li>The sample story uses an invented listener.</li>
+      <li>It has not yet been tested with a real export, very large histories or a range of phones.</li>
+      <li>"Connect with Spotify" is not available yet.</li>
+    </ul>
+  </section>
+
+  <footer>Soundprint is an independent project. It is not made or endorsed by Spotify.</footer>
+</main>
+</body>
+</html>

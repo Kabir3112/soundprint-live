@@ -1,0 +1,5954 @@
+{
+ "meta": {
+  "is_sample": true,
+  "start": "2024-06-01",
+  "end": "2026-11-30",
+  "warmup_months": [
+   "2024-06",
+   "2024-07",
+   "2024-08"
+  ]
+ },
+ "volume": {
+  "total_streams": 26124,
+  "total_hours": 1411.08,
+  "active_days": 869,
+  "streams_per_active_day": 30.0621
+ },
+ "discovery": [
+  {
+   "month": "2024-06",
+   "streams": 766,
+   "new_track_rate": 0.3133,
+   "new_artist_rate": 0.1488
+  },
+  {
+   "month": "2024-07",
+   "streams": 768,
+   "new_track_rate": 0.1875,
+   "new_artist_rate": 0.0521
+  },
+  {
+   "month": "2024-08",
+   "streams": 735,
+   "new_track_rate": 0.1605,
+   "new_artist_rate": 0.0286
+  },
+  {
+   "month": "2024-09",
+   "streams": 784,
+   "new_track_rate": 0.1378,
+   "new_artist_rate": 0.0191
+  },
+  {
+   "month": "2024-10",
+   "streams": 828,
+   "new_track_rate": 0.1522,
+   "new_artist_rate": 0.0254
+  },
+  {
+   "month": "2024-11",
+   "streams": 1128,
+   "new_track_rate": 0.1445,
+   "new_artist_rate": 0.0248
+  },
+  {
+   "month": "2024-12",
+   "streams": 1123,
+   "new_track_rate": 0.1131,
+   "new_artist_rate": 0.0089
+  },
+  {
+   "month": "2025-01",
+   "streams": 1149,
+   "new_track_rate": 0.1401,
+   "new_artist_rate": 0.0226
+  },
+  {
+   "month": "2025-02",
+   "streams": 971,
+   "new_track_rate": 0.1112,
+   "new_artist_rate": 0.0206
+  },
+  {
+   "month": "2025-03",
+   "streams": 882,
+   "new_track_rate": 0.1032,
+   "new_artist_rate": 0.0125
+  },
+  {
+   "month": "2025-04",
+   "streams": 769,
+   "new_track_rate": 0.1456,
+   "new_artist_rate": 0.0182
+  },
+  {
+   "month": "2025-05",
+   "streams": 775,
+   "new_track_rate": 0.1897,
+   "new_artist_rate": 0.0335
+  },
+  {
+   "month": "2025-06",
+   "streams": 672,
+   "new_track_rate": 0.1384,
+   "new_artist_rate": 0.0208
+  },
+  {
+   "month": "2025-07",
+   "streams": 664,
+   "new_track_rate": 0.1627,
+   "new_artist_rate": 0.0241
+  },
+  {
+   "month": "2025-08",
+   "streams": 794,
+   "new_track_rate": 0.1599,
+   "new_artist_rate": 0.0214
+  },
+  {
+   "month": "2025-09",
+   "streams": 801,
+   "new_track_rate": 0.1536,
+   "new_artist_rate": 0.0175
+  },
+  {
+   "month": "2025-10",
+   "streams": 847,
+   "new_track_rate": 0.1995,
+   "new_artist_rate": 0.026
+  },
+  {
+   "month": "2025-11",
+   "streams": 1138,
+   "new_track_rate": 0.1714,
+   "new_artist_rate": 0.0228
+  },
+  {
+   "month": "2025-12",
+   "streams": 1105,
+   "new_track_rate": 0.1719,
+   "new_artist_rate": 0.0181
+  },
+  {
+   "month": "2026-01",
+   "streams": 1150,
+   "new_track_rate": 0.1522,
+   "new_artist_rate": 0.0157
+  },
+  {
+   "month": "2026-02",
+   "streams": 833,
+   "new_track_rate": 0.1537,
+   "new_artist_rate": 0.024
+  },
+  {
+   "month": "2026-03",
+   "streams": 933,
+   "new_track_rate": 0.1886,
+   "new_artist_rate": 0.0386
+  },
+  {
+   "month": "2026-04",
+   "streams": 729,
+   "new_track_rate": 0.2044,
+   "new_artist_rate": 0.0247
+  },
+  {
+   "month": "2026-05",
+   "streams": 819,
+   "new_track_rate": 0.1685,
+   "new_artist_rate": 0.0232
+  },
+  {
+   "month": "2026-06",
+   "streams": 664,
+   "new_track_rate": 0.1898,
+   "new_artist_rate": 0.0271
+  },
+  {
+   "month": "2026-07",
+   "streams": 721,
+   "new_track_rate": 0.1761,
+   "new_artist_rate": 0.0194
+  },
+  {
+   "month": "2026-08",
+   "streams": 846,
+   "new_track_rate": 0.1678,
+   "new_artist_rate": 0.0236
+  },
+  {
+   "month": "2026-09",
+   "streams": 903,
+   "new_track_rate": 0.196,
+   "new_artist_rate": 0.0277
+  },
+  {
+   "month": "2026-10",
+   "streams": 861,
+   "new_track_rate": 0.1533,
+   "new_artist_rate": 0.0232
+  },
+  {
+   "month": "2026-11",
+   "streams": 966,
+   "new_track_rate": 0.1542,
+   "new_artist_rate": 0.0207
+  }
+ ],
+ "concentration": {
+  "top10_share": 0.1906,
+  "gini": 0.6565,
+  "artist_count": 703,
+  "top_artists": [
+   {
+    "artist": "The Morpolbry Motel",
+    "streams": 686,
+    "share": 0.0263
+   },
+   {
+    "artist": "Veypolkes Motel",
+    "streams": 630,
+    "share": 0.0241
+   },
+   {
+    "artist": "Bryvel Signal",
+    "streams": 584,
+    "share": 0.0224
+   },
+   {
+    "artist": "Elaono",
+    "streams": 531,
+    "share": 0.0203
+   },
+   {
+    "artist": "Lumkes",
+    "streams": 501,
+    "share": 0.0192
+   },
+   {
+    "artist": "The Quavey Orchard",
+    "streams": 471,
+    "share": 0.018
+   },
+   {
+    "artist": "Slow Grosol",
+    "streams": 412,
+    "share": 0.0158
+   },
+   {
+    "artist": "Lumith Orchard",
+    "streams": 398,
+    "share": 0.0152
+   },
+   {
+    "artist": "Eladra Parade",
+    "streams": 393,
+    "share": 0.015
+   },
+   {
+    "artist": "The Grolumpol Atlas",
+    "streams": 374,
+    "share": 0.0143
+   }
+  ]
+ },
+ "repeat": {
+  "unique_tracks": 4269,
+  "avg_plays_per_track": 6.1195,
+  "distribution": [
+   {
+    "bucket": "1",
+    "tracks": 1585
+   },
+   {
+    "bucket": "2-5",
+    "tracks": 1667
+   },
+   {
+    "bucket": "6-10",
+    "tracks": 489
+   },
+   {
+    "bucket": "11-25",
+    "tracks": 362
+   },
+   {
+    "bucket": "26-50",
+    "tracks": 98
+   },
+   {
+    "bucket": "51+",
+    "tracks": 68
+   }
+  ],
+  "top_tracks": [
+   {
+    "track": "Glass Postcards",
+    "artist": "Veypolkes Motel",
+    "streams": 296
+   },
+   {
+    "track": "Faded Postcards",
+    "artist": "Bryvel Signal",
+    "streams": 244
+   },
+   {
+    "track": "Crooked Fireflies",
+    "artist": "The Morpolbry Motel",
+    "streams": 230
+   },
+   {
+    "track": "Crooked Letters",
+    "artist": "The Quavey Orchard",
+    "streams": 206
+   },
+   {
+    "track": "Slow Shadows",
+    "artist": "Dravelnar Motel",
+    "streams": 182
+   },
+   {
+    "track": "Late Gardens",
+    "artist": "The Umenar Tide",
+    "streams": 178
+   },
+   {
+    "track": "Second Shadows",
+    "artist": "Elaono",
+    "streams": 175
+   },
+   {
+    "track": "Slow Satellites",
+    "artist": "Lumkes",
+    "streams": 173
+   },
+   {
+    "track": "Faded Letters",
+    "artist": "Lumith Orchard",
+    "streams": 165
+   },
+   {
+    "track": "Faded Rivers",
+    "artist": "The Grolumpol Atlas",
+    "streams": 163
+   }
+  ]
+ },
+ "completion": {
+  "total_plays": 29011,
+  "real_listen_rate": 0.9005,
+  "skip_rate": 0.1889,
+  "completion_rate": 0.7744
+ },
+ "clock": [
+  [
+   116,
+   52,
+   13,
+   0,
+   0,
+   14,
+   122,
+   161,
+   247,
+   299,
+   192,
+   240,
+   211,
+   225,
+   128,
+   141,
+   180,
+   172,
+   200,
+   212,
+   212,
+   194,
+   232,
+   202
+  ],
+  [
+   159,
+   16,
+   7,
+   0,
+   0,
+   16,
+   43,
+   159,
+   217,
+   268,
+   186,
+   152,
+   177,
+   268,
+   94,
+   150,
+   180,
+   226,
+   327,
+   232,
+   117,
+   108,
+   90,
+   118
+  ],
+  [
+   83,
+   41,
+   0,
+   0,
+   0,
+   27,
+   82,
+   226,
+   258,
+   190,
+   172,
+   75,
+   158,
+   188,
+   206,
+   187,
+   217,
+   228,
+   342,
+   295,
+   146,
+   134,
+   190,
+   102
+  ],
+  [
+   88,
+   36,
+   11,
+   0,
+   0,
+   10,
+   103,
+   199,
+   327,
+   293,
+   258,
+   82,
+   139,
+   149,
+   201,
+   201,
+   200,
+   196,
+   267,
+   209,
+   204,
+   244,
+   246,
+   198
+  ],
+  [
+   112,
+   30,
+   10,
+   0,
+   0,
+   30,
+   53,
+   157,
+   395,
+   294,
+   207,
+   193,
+   289,
+   192,
+   221,
+   218,
+   250,
+   280,
+   310,
+   255,
+   254,
+   266,
+   268,
+   209
+  ],
+  [
+   268,
+   187,
+   110,
+   66,
+   19,
+   0,
+   8,
+   55,
+   46,
+   144,
+   233,
+   287,
+   194,
+   143,
+   181,
+   185,
+   212,
+   256,
+   267,
+   255,
+   201,
+   280,
+   214,
+   216
+  ],
+  [
+   167,
+   65,
+   51,
+   25,
+   1,
+   0,
+   7,
+   24,
+   130,
+   108,
+   136,
+   203,
+   202,
+   208,
+   139,
+   140,
+   187,
+   136,
+   148,
+   214,
+   245,
+   167,
+   168,
+   250
+  ]
+ ],
+ "taste_drift": [
+  {
+   "quarter": "2024-Q2",
+   "top_artists": [
+    {
+     "artist": "Zinumevel",
+     "streams": 65
+    },
+    {
+     "artist": "Lumkes",
+     "streams": 37
+    },
+    {
+     "artist": "Lumfensol",
+     "streams": 30
+    },
+    {
+     "artist": "Quiet Lumtorzin",
+     "streams": 28
+    },
+    {
+     "artist": "Solvey",
+     "streams": 27
+    }
+   ],
+   "new_in_top": [],
+   "dropped_from_top": [],
+   "overlap": null,
+   "top_genres": []
+  },
+  {
+   "quarter": "2024-Q3",
+   "top_artists": [
+    {
+     "artist": "The Grolumpol Atlas",
+     "streams": 149
+    },
+    {
+     "artist": "Lumith Orchard",
+     "streams": 140
+    },
+    {
+     "artist": "The Polkes Tide",
+     "streams": 85
+    },
+    {
+     "artist": "Late Elaix",
+     "streams": 72
+    },
+    {
+     "artist": "The Quaono Assembly",
+     "streams": 72
+    }
+   ],
+   "new_in_top": [
+    "The Grolumpol Atlas",
+    "Lumith Orchard",
+    "The Polkes Tide",
+    "Late Elaix",
+    "The Quaono Assembly"
+   ],
+   "dropped_from_top": [
+    "Zinumevel",
+    "Lumkes",
+    "Lumfensol",
+    "Quiet Lumtorzin",
+    "Solvey"
+   ],
+   "overlap": 0.0,
+   "top_genres": []
+  },
+  {
+   "quarter": "2024-Q4",
+   "top_artists": [
+    {
+     "artist": "Bryvel Signal",
+     "streams": 310
+    },
+    {
+     "artist": "The Quavey Orchard",
+     "streams": 241
+    },
+    {
+     "artist": "Eladra Parade",
+     "streams": 215
+    },
+    {
+     "artist": "Quadraela Parade",
+     "streams": 177
+    },
+    {
+     "artist": "Slow Grosol",
+     "streams": 99
+    }
+   ],
+   "new_in_top": [
+    "Bryvel Signal",
+    "The Quavey Orchard",
+    "Eladra Parade",
+    "Quadraela Parade",
+    "Slow Grosol"
+   ],
+   "dropped_from_top": [
+    "The Grolumpol Atlas",
+    "Lumith Orchard",
+    "The Polkes Tide",
+    "Late Elaix",
+    "The Quaono Assembly"
+   ],
+   "overlap": 0.0,
+   "top_genres": []
+  },
+  {
+   "quarter": "2025-Q1",
+   "top_artists": [
+    {
+     "artist": "The Morpolbry Motel",
+     "streams": 512
+    },
+    {
+     "artist": "Torgrovel",
+     "streams": 148
+    },
+    {
+     "artist": "Slow Grosol",
+     "streams": 115
+    },
+    {
+     "artist": "Lumkes",
+     "streams": 112
+    },
+    {
+     "artist": "Eladra Parade",
+     "streams": 100
+    }
+   ],
+   "new_in_top": [
+    "The Morpolbry Motel",
+    "Torgrovel",
+    "Lumkes"
+   ],
+   "dropped_from_top": [
+    "Bryvel Signal",
+    "The Quavey Orchard",
+    "Quadraela Parade"
+   ],
+   "overlap": 0.4,
+   "top_genres": []
+  },
+  {
+   "quarter": "2025-Q2",
+   "top_artists": [
+    {
+     "artist": "Veypolkes Motel",
+     "streams": 140
+    },
+    {
+     "artist": "Slow Grosol",
+     "streams": 91
+    },
+    {
+     "artist": "Lumkes",
+     "streams": 75
+    },
+    {
+     "artist": "Elaono",
+     "streams": 69
+    },
+    {
+     "artist": "Bryvel Signal",
+     "streams": 65
+    }
+   ],
+   "new_in_top": [
+    "Veypolkes Motel",
+    "Elaono",
+    "Bryvel Signal"
+   ],
+   "dropped_from_top": [
+    "The Morpolbry Motel",
+    "Torgrovel",
+    "Eladra Parade"
+   ],
+   "overlap": 0.4,
+   "top_genres": []
+  },
+  {
+   "quarter": "2025-Q3",
+   "top_artists": [
+    {
+     "artist": "Veypolkes Motel",
+     "streams": 228
+    },
+    {
+     "artist": "Elaono",
+     "streams": 148
+    },
+    {
+     "artist": "The Umenar Tide",
+     "streams": 141
+    },
+    {
+     "artist": "The Solbrydra Orchard",
+     "streams": 138
+    },
+    {
+     "artist": "Polzin Foxes",
+     "streams": 89
+    }
+   ],
+   "new_in_top": [
+    "The Umenar Tide",
+    "The Solbrydra Orchard",
+    "Polzin Foxes"
+   ],
+   "dropped_from_top": [
+    "Slow Grosol",
+    "Lumkes",
+    "Bryvel Signal"
+   ],
+   "overlap": 0.4,
+   "top_genres": []
+  },
+  {
+   "quarter": "2025-Q4",
+   "top_artists": [
+    {
+     "artist": "Polmorbry Harbour",
+     "streams": 114
+    },
+    {
+     "artist": "Lumkes",
+     "streams": 101
+    },
+    {
+     "artist": "The Umenar Tide",
+     "streams": 100
+    },
+    {
+     "artist": "Lumith Orchard",
+     "streams": 80
+    },
+    {
+     "artist": "The Quavey Orchard",
+     "streams": 79
+    }
+   ],
+   "new_in_top": [
+    "Polmorbry Harbour",
+    "Lumkes",
+    "Lumith Orchard",
+    "The Quavey Orchard"
+   ],
+   "dropped_from_top": [
+    "Veypolkes Motel",
+    "Elaono",
+    "The Solbrydra Orchard",
+    "Polzin Foxes"
+   ],
+   "overlap": 0.2,
+   "top_genres": []
+  },
+  {
+   "quarter": "2026-Q1",
+   "top_artists": [
+    {
+     "artist": "Dravelnar Motel",
+     "streams": 80
+    },
+    {
+     "artist": "Qualum Tide",
+     "streams": 68
+    },
+    {
+     "artist": "Velith",
+     "streams": 61
+    },
+    {
+     "artist": "The Solbrydra Orchard",
+     "streams": 52
+    },
+    {
+     "artist": "Polmorbry Harbour",
+     "streams": 51
+    }
+   ],
+   "new_in_top": [
+    "Dravelnar Motel",
+    "Qualum Tide",
+    "Velith",
+    "The Solbrydra Orchard"
+   ],
+   "dropped_from_top": [
+    "Lumkes",
+    "The Umenar Tide",
+    "Lumith Orchard",
+    "The Quavey Orchard"
+   ],
+   "overlap": 0.2,
+   "top_genres": []
+  },
+  {
+   "quarter": "2026-Q2",
+   "top_artists": [
+    {
+     "artist": "Velith",
+     "streams": 69
+    },
+    {
+     "artist": "The Quavey Orchard",
+     "streams": 48
+    },
+    {
+     "artist": "Poldra",
+     "streams": 44
+    },
+    {
+     "artist": "Velqua",
+     "streams": 43
+    },
+    {
+     "artist": "The Umenar Tide",
+     "streams": 33
+    }
+   ],
+   "new_in_top": [
+    "The Quavey Orchard",
+    "Poldra",
+    "Velqua",
+    "The Umenar Tide"
+   ],
+   "dropped_from_top": [
+    "Dravelnar Motel",
+    "Qualum Tide",
+    "The Solbrydra Orchard",
+    "Polmorbry Harbour"
+   ],
+   "overlap": 0.2,
+   "top_genres": []
+  },
+  {
+   "quarter": "2026-Q3",
+   "top_artists": [
+    {
+     "artist": "Veypolkes Motel",
+     "streams": 82
+    },
+    {
+     "artist": "The Onokes Foxes",
+     "streams": 76
+    },
+    {
+     "artist": "Elaono",
+     "streams": 66
+    },
+    {
+     "artist": "The Umenar Tide",
+     "streams": 65
+    },
+    {
+     "artist": "Quavel Choir",
+     "streams": 60
+    }
+   ],
+   "new_in_top": [
+    "Veypolkes Motel",
+    "The Onokes Foxes",
+    "Elaono",
+    "Quavel Choir"
+   ],
+   "dropped_from_top": [
+    "Velith",
+    "The Quavey Orchard",
+    "Poldra",
+    "Velqua"
+   ],
+   "overlap": 0.2,
+   "top_genres": []
+  },
+  {
+   "quarter": "2026-Q4",
+   "top_artists": [
+    {
+     "artist": "Velvet Ithzin",
+     "streams": 144
+    },
+    {
+     "artist": "Quavel Choir",
+     "streams": 57
+    },
+    {
+     "artist": "The Nardra Choir",
+     "streams": 50
+    },
+    {
+     "artist": "The Solbrydra Orchard",
+     "streams": 50
+    },
+    {
+     "artist": "Veypolkes Motel",
+     "streams": 41
+    }
+   ],
+   "new_in_top": [
+    "Velvet Ithzin",
+    "The Nardra Choir",
+    "The Solbrydra Orchard"
+   ],
+   "dropped_from_top": [
+    "The Onokes Foxes",
+    "Elaono",
+    "The Umenar Tide"
+   ],
+   "overlap": 0.4,
+   "top_genres": []
+  }
+ ],
+ "seasonality": [
+  {
+   "month": "2024-06",
+   "hours": 41.49
+  },
+  {
+   "month": "2024-07",
+   "hours": 40.89
+  },
+  {
+   "month": "2024-08",
+   "hours": 39.6
+  },
+  {
+   "month": "2024-09",
+   "hours": 41.46
+  },
+  {
+   "month": "2024-10",
+   "hours": 44.05
+  },
+  {
+   "month": "2024-11",
+   "hours": 58.33
+  },
+  {
+   "month": "2024-12",
+   "hours": 59.38
+  },
+  {
+   "month": "2025-01",
+   "hours": 60.84
+  },
+  {
+   "month": "2025-02",
+   "hours": 50.77
+  },
+  {
+   "month": "2025-03",
+   "hours": 48.94
+  },
+  {
+   "month": "2025-04",
+   "hours": 43.04
+  },
+  {
+   "month": "2025-05",
+   "hours": 43.08
+  },
+  {
+   "month": "2025-06",
+   "hours": 36.06
+  },
+  {
+   "month": "2025-07",
+   "hours": 35.17
+  },
+  {
+   "month": "2025-08",
+   "hours": 43.46
+  },
+  {
+   "month": "2025-09",
+   "hours": 42.24
+  },
+  {
+   "month": "2025-10",
+   "hours": 47.69
+  },
+  {
+   "month": "2025-11",
+   "hours": 59.97
+  },
+  {
+   "month": "2025-12",
+   "hours": 61.11
+  },
+  {
+   "month": "2026-01",
+   "hours": 61.65
+  },
+  {
+   "month": "2026-02",
+   "hours": 45.34
+  },
+  {
+   "month": "2026-03",
+   "hours": 50.85
+  },
+  {
+   "month": "2026-04",
+   "hours": 39.4
+  },
+  {
+   "month": "2026-05",
+   "hours": 44.65
+  },
+  {
+   "month": "2026-06",
+   "hours": 36.51
+  },
+  {
+   "month": "2026-07",
+   "hours": 39.22
+  },
+  {
+   "month": "2026-08",
+   "hours": 46.33
+  },
+  {
+   "month": "2026-09",
+   "hours": 49.08
+  },
+  {
+   "month": "2026-10",
+   "hours": 47.48
+  },
+  {
+   "month": "2026-11",
+   "hours": 52.99
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "start": "2024-06-01",
+   "end": "2024-12-31",
+   "partial_start": true,
+   "partial_end": false,
+   "is_first_year": true,
+   "total_streams": 6132,
+   "total_minutes": 19512,
+   "active_days": 200,
+   "artist_count": 249,
+   "track_count": 1026,
+   "tracks_played_once": 346,
+   "new_artists": null,
+   "new_track_rate": 0.1356,
+   "top10_share": 0.2908,
+   "night_share": 0.4292,
+   "daily": [
+    {
+     "date": "2024-06-01",
+     "streams": 39
+    },
+    {
+     "date": "2024-06-02",
+     "streams": 7
+    },
+    {
+     "date": "2024-06-03",
+     "streams": 47
+    },
+    {
+     "date": "2024-06-04",
+     "streams": 0
+    },
+    {
+     "date": "2024-06-05",
+     "streams": 24
+    },
+    {
+     "date": "2024-06-06",
+     "streams": 37
+    },
+    {
+     "date": "2024-06-07",
+     "streams": 33
+    },
+    {
+     "date": "2024-06-08",
+     "streams": 63
+    },
+    {
+     "date": "2024-06-09",
+     "streams": 34
+    },
+    {
+     "date": "2024-06-10",
+     "streams": 19
+    },
+    {
+     "date": "2024-06-11",
+     "streams": 9
+    },
+    {
+     "date": "2024-06-12",
+     "streams": 33
+    },
+    {
+     "date": "2024-06-13",
+     "streams": 17
+    },
+    {
+     "date": "2024-06-14",
+     "streams": 0
+    },
+    {
+     "date": "2024-06-15",
+     "streams": 27
+    },
+    {
+     "date": "2024-06-16",
+     "streams": 18
+    },
+    {
+     "date": "2024-06-17",
+     "streams": 15
+    },
+    {
+     "date": "2024-06-18",
+     "streams": 16
+    },
+    {
+     "date": "2024-06-19",
+     "streams": 22
+    },
+    {
+     "date": "2024-06-20",
+     "streams": 21
+    },
+    {
+     "date": "2024-06-21",
+     "streams": 54
+    },
+    {
+     "date": "2024-06-22",
+     "streams": 18
+    },
+    {
+     "date": "2024-06-23",
+     "streams": 20
+    },
+    {
+     "date": "2024-06-24",
+     "streams": 25
+    },
+    {
+     "date": "2024-06-25",
+     "streams": 61
+    },
+    {
+     "date": "2024-06-26",
+     "streams": 36
+    },
+    {
+     "date": "2024-06-27",
+     "streams": 22
+    },
+    {
+     "date": "2024-06-28",
+     "streams": 12
+    },
+    {
+     "date": "2024-06-29",
+     "streams": 18
+    },
+    {
+     "date": "2024-06-30",
+     "streams": 19
+    },
+    {
+     "date": "2024-07-01",
+     "streams": 23
+    },
+    {
+     "date": "2024-07-02",
+     "streams": 0
+    },
+    {
+     "date": "2024-07-03",
+     "streams": 25
+    },
+    {
+     "date": "2024-07-04",
+     "streams": 12
+    },
+    {
+     "date": "2024-07-05",
+     "streams": 25
+    },
+    {
+     "date": "2024-07-06",
+     "streams": 20
+    },
+    {
+     "date": "2024-07-07",
+     "streams": 24
+    },
+    {
+     "date": "2024-07-08",
+     "streams": 26
+    },
+    {
+     "date": "2024-07-09",
+     "streams": 25
+    },
+    {
+     "date": "2024-07-10",
+     "streams": 27
+    },
+    {
+     "date": "2024-07-11",
+     "streams": 23
+    },
+    {
+     "date": "2024-07-12",
+     "streams": 16
+    },
+    {
+     "date": "2024-07-13",
+     "streams": 33
+    },
+    {
+     "date": "2024-07-14",
+     "streams": 39
+    },
+    {
+     "date": "2024-07-15",
+     "streams": 20
+    },
+    {
+     "date": "2024-07-16",
+     "streams": 25
+    },
+    {
+     "date": "2024-07-17",
+     "streams": 28
+    },
+    {
+     "date": "2024-07-18",
+     "streams": 14
+    },
+    {
+     "date": "2024-07-19",
+     "streams": 23
+    },
+    {
+     "date": "2024-07-20",
+     "streams": 14
+    },
+    {
+     "date": "2024-07-21",
+     "streams": 29
+    },
+    {
+     "date": "2024-07-22",
+     "streams": 20
+    },
+    {
+     "date": "2024-07-23",
+     "streams": 0
+    },
+    {
+     "date": "2024-07-24",
+     "streams": 29
+    },
+    {
+     "date": "2024-07-25",
+     "streams": 56
+    },
+    {
+     "date": "2024-07-26",
+     "streams": 41
+    },
+    {
+     "date": "2024-07-27",
+     "streams": 89
+    },
+    {
+     "date": "2024-07-28",
+     "streams": 6
+    },
+    {
+     "date": "2024-07-29",
+     "streams": 41
+    },
+    {
+     "date": "2024-07-30",
+     "streams": 0
+    },
+    {
+     "date": "2024-07-31",
+     "streams": 15
+    },
+    {
+     "date": "2024-08-01",
+     "streams": 19
+    },
+    {
+     "date": "2024-08-02",
+     "streams": 19
+    },
+    {
+     "date": "2024-08-03",
+     "streams": 30
+    },
+    {
+     "date": "2024-08-04",
+     "streams": 18
+    },
+    {
+     "date": "2024-08-05",
+     "streams": 14
+    },
+    {
+     "date": "2024-08-06",
+     "streams": 23
+    },
+    {
+     "date": "2024-08-07",
+     "streams": 33
+    },
+    {
+     "date": "2024-08-08",
+     "streams": 34
+    },
+    {
+     "date": "2024-08-09",
+     "streams": 20
+    },
+    {
+     "date": "2024-08-10",
+     "streams": 0
+    },
+    {
+     "date": "2024-08-11",
+     "streams": 7
+    },
+    {
+     "date": "2024-08-12",
+     "streams": 34
+    },
+    {
+     "date": "2024-08-13",
+     "streams": 35
+    },
+    {
+     "date": "2024-08-14",
+     "streams": 27
+    },
+    {
+     "date": "2024-08-15",
+     "streams": 0
+    },
+    {
+     "date": "2024-08-16",
+     "streams": 28
+    },
+    {
+     "date": "2024-08-17",
+     "streams": 36
+    },
+    {
+     "date": "2024-08-18",
+     "streams": 58
+    },
+    {
+     "date": "2024-08-19",
+     "streams": 21
+    },
+    {
+     "date": "2024-08-20",
+     "streams": 16
+    },
+    {
+     "date": "2024-08-21",
+     "streams": 26
+    },
+    {
+     "date": "2024-08-22",
+     "streams": 31
+    },
+    {
+     "date": "2024-08-23",
+     "streams": 21
+    },
+    {
+     "date": "2024-08-24",
+     "streams": 20
+    },
+    {
+     "date": "2024-08-25",
+     "streams": 0
+    },
+    {
+     "date": "2024-08-26",
+     "streams": 18
+    },
+    {
+     "date": "2024-08-27",
+     "streams": 19
+    },
+    {
+     "date": "2024-08-28",
+     "streams": 11
+    },
+    {
+     "date": "2024-08-29",
+     "streams": 41
+    },
+    {
+     "date": "2024-08-30",
+     "streams": 45
+    },
+    {
+     "date": "2024-08-31",
+     "streams": 31
+    },
+    {
+     "date": "2024-09-01",
+     "streams": 9
+    },
+    {
+     "date": "2024-09-02",
+     "streams": 57
+    },
+    {
+     "date": "2024-09-03",
+     "streams": 29
+    },
+    {
+     "date": "2024-09-04",
+     "streams": 18
+    },
+    {
+     "date": "2024-09-05",
+     "streams": 41
+    },
+    {
+     "date": "2024-09-06",
+     "streams": 21
+    },
+    {
+     "date": "2024-09-07",
+     "streams": 17
+    },
+    {
+     "date": "2024-09-08",
+     "streams": 21
+    },
+    {
+     "date": "2024-09-09",
+     "streams": 0
+    },
+    {
+     "date": "2024-09-10",
+     "streams": 20
+    },
+    {
+     "date": "2024-09-11",
+     "streams": 18
+    },
+    {
+     "date": "2024-09-12",
+     "streams": 46
+    },
+    {
+     "date": "2024-09-13",
+     "streams": 13
+    },
+    {
+     "date": "2024-09-14",
+     "streams": 18
+    },
+    {
+     "date": "2024-09-15",
+     "streams": 21
+    },
+    {
+     "date": "2024-09-16",
+     "streams": 14
+    },
+    {
+     "date": "2024-09-17",
+     "streams": 29
+    },
+    {
+     "date": "2024-09-18",
+     "streams": 11
+    },
+    {
+     "date": "2024-09-19",
+     "streams": 42
+    },
+    {
+     "date": "2024-09-20",
+     "streams": 45
+    },
+    {
+     "date": "2024-09-21",
+     "streams": 40
+    },
+    {
+     "date": "2024-09-22",
+     "streams": 20
+    },
+    {
+     "date": "2024-09-23",
+     "streams": 33
+    },
+    {
+     "date": "2024-09-24",
+     "streams": 17
+    },
+    {
+     "date": "2024-09-25",
+     "streams": 40
+    },
+    {
+     "date": "2024-09-26",
+     "streams": 28
+    },
+    {
+     "date": "2024-09-27",
+     "streams": 22
+    },
+    {
+     "date": "2024-09-28",
+     "streams": 16
+    },
+    {
+     "date": "2024-09-29",
+     "streams": 47
+    },
+    {
+     "date": "2024-09-30",
+     "streams": 31
+    },
+    {
+     "date": "2024-10-01",
+     "streams": 17
+    },
+    {
+     "date": "2024-10-02",
+     "streams": 32
+    },
+    {
+     "date": "2024-10-03",
+     "streams": 14
+    },
+    {
+     "date": "2024-10-04",
+     "streams": 37
+    },
+    {
+     "date": "2024-10-05",
+     "streams": 29
+    },
+    {
+     "date": "2024-10-06",
+     "streams": 14
+    },
+    {
+     "date": "2024-10-07",
+     "streams": 19
+    },
+    {
+     "date": "2024-10-08",
+     "streams": 47
+    },
+    {
+     "date": "2024-10-09",
+     "streams": 24
+    },
+    {
+     "date": "2024-10-10",
+     "streams": 0
+    },
+    {
+     "date": "2024-10-11",
+     "streams": 36
+    },
+    {
+     "date": "2024-10-12",
+     "streams": 53
+    },
+    {
+     "date": "2024-10-13",
+     "streams": 58
+    },
+    {
+     "date": "2024-10-14",
+     "streams": 46
+    },
+    {
+     "date": "2024-10-15",
+     "streams": 18
+    },
+    {
+     "date": "2024-10-16",
+     "streams": 14
+    },
+    {
+     "date": "2024-10-17",
+     "streams": 20
+    },
+    {
+     "date": "2024-10-18",
+     "streams": 0
+    },
+    {
+     "date": "2024-10-19",
+     "streams": 43
+    },
+    {
+     "date": "2024-10-20",
+     "streams": 10
+    },
+    {
+     "date": "2024-10-21",
+     "streams": 30
+    },
+    {
+     "date": "2024-10-22",
+     "streams": 26
+    },
+    {
+     "date": "2024-10-23",
+     "streams": 12
+    },
+    {
+     "date": "2024-10-24",
+     "streams": 24
+    },
+    {
+     "date": "2024-10-25",
+     "streams": 34
+    },
+    {
+     "date": "2024-10-26",
+     "streams": 72
+    },
+    {
+     "date": "2024-10-27",
+     "streams": 6
+    },
+    {
+     "date": "2024-10-28",
+     "streams": 21
+    },
+    {
+     "date": "2024-10-29",
+     "streams": 20
+    },
+    {
+     "date": "2024-10-30",
+     "streams": 22
+    },
+    {
+     "date": "2024-10-31",
+     "streams": 30
+    },
+    {
+     "date": "2024-11-01",
+     "streams": 41
+    },
+    {
+     "date": "2024-11-02",
+     "streams": 41
+    },
+    {
+     "date": "2024-11-03",
+     "streams": 34
+    },
+    {
+     "date": "2024-11-04",
+     "streams": 0
+    },
+    {
+     "date": "2024-11-05",
+     "streams": 0
+    },
+    {
+     "date": "2024-11-06",
+     "streams": 9
+    },
+    {
+     "date": "2024-11-07",
+     "streams": 37
+    },
+    {
+     "date": "2024-11-08",
+     "streams": 65
+    },
+    {
+     "date": "2024-11-09",
+     "streams": 52
+    },
+    {
+     "date": "2024-11-10",
+     "streams": 42
+    },
+    {
+     "date": "2024-11-11",
+     "streams": 31
+    },
+    {
+     "date": "2024-11-12",
+     "streams": 20
+    },
+    {
+     "date": "2024-11-13",
+     "streams": 42
+    },
+    {
+     "date": "2024-11-14",
+     "streams": 34
+    },
+    {
+     "date": "2024-11-15",
+     "streams": 22
+    },
+    {
+     "date": "2024-11-16",
+     "streams": 31
+    },
+    {
+     "date": "2024-11-17",
+     "streams": 17
+    },
+    {
+     "date": "2024-11-18",
+     "streams": 26
+    },
+    {
+     "date": "2024-11-19",
+     "streams": 30
+    },
+    {
+     "date": "2024-11-20",
+     "streams": 70
+    },
+    {
+     "date": "2024-11-21",
+     "streams": 34
+    },
+    {
+     "date": "2024-11-22",
+     "streams": 48
+    },
+    {
+     "date": "2024-11-23",
+     "streams": 60
+    },
+    {
+     "date": "2024-11-24",
+     "streams": 14
+    },
+    {
+     "date": "2024-11-25",
+     "streams": 53
+    },
+    {
+     "date": "2024-11-26",
+     "streams": 60
+    },
+    {
+     "date": "2024-11-27",
+     "streams": 47
+    },
+    {
+     "date": "2024-11-28",
+     "streams": 50
+    },
+    {
+     "date": "2024-11-29",
+     "streams": 41
+    },
+    {
+     "date": "2024-11-30",
+     "streams": 77
+    },
+    {
+     "date": "2024-12-01",
+     "streams": 22
+    },
+    {
+     "date": "2024-12-02",
+     "streams": 77
+    },
+    {
+     "date": "2024-12-03",
+     "streams": 38
+    },
+    {
+     "date": "2024-12-04",
+     "streams": 19
+    },
+    {
+     "date": "2024-12-05",
+     "streams": 59
+    },
+    {
+     "date": "2024-12-06",
+     "streams": 28
+    },
+    {
+     "date": "2024-12-07",
+     "streams": 30
+    },
+    {
+     "date": "2024-12-08",
+     "streams": 36
+    },
+    {
+     "date": "2024-12-09",
+     "streams": 41
+    },
+    {
+     "date": "2024-12-10",
+     "streams": 45
+    },
+    {
+     "date": "2024-12-11",
+     "streams": 0
+    },
+    {
+     "date": "2024-12-12",
+     "streams": 58
+    },
+    {
+     "date": "2024-12-13",
+     "streams": 38
+    },
+    {
+     "date": "2024-12-14",
+     "streams": 25
+    },
+    {
+     "date": "2024-12-15",
+     "streams": 17
+    },
+    {
+     "date": "2024-12-16",
+     "streams": 50
+    },
+    {
+     "date": "2024-12-17",
+     "streams": 27
+    },
+    {
+     "date": "2024-12-18",
+     "streams": 17
+    },
+    {
+     "date": "2024-12-19",
+     "streams": 73
+    },
+    {
+     "date": "2024-12-20",
+     "streams": 44
+    },
+    {
+     "date": "2024-12-21",
+     "streams": 44
+    },
+    {
+     "date": "2024-12-22",
+     "streams": 20
+    },
+    {
+     "date": "2024-12-23",
+     "streams": 19
+    },
+    {
+     "date": "2024-12-24",
+     "streams": 33
+    },
+    {
+     "date": "2024-12-25",
+     "streams": 45
+    },
+    {
+     "date": "2024-12-26",
+     "streams": 44
+    },
+    {
+     "date": "2024-12-27",
+     "streams": 53
+    },
+    {
+     "date": "2024-12-28",
+     "streams": 51
+    },
+    {
+     "date": "2024-12-29",
+     "streams": 21
+    },
+    {
+     "date": "2024-12-30",
+     "streams": 23
+    },
+    {
+     "date": "2024-12-31",
+     "streams": 26
+    }
+   ],
+   "first_stream": {
+    "date": "2024-06-01",
+    "time": "10:45",
+    "track": "Amber Maps",
+    "artist": "Umesol Harbour"
+   },
+   "top_day": {
+    "date": "2024-07-27",
+    "streams": 89,
+    "minutes": 276
+   },
+   "longest_run": {
+    "days": 35,
+    "start": "2024-11-06",
+    "end": "2024-12-10"
+   },
+   "top_tracks": [
+    {
+     "track": "Faded Postcards",
+     "artist": "Bryvel Signal",
+     "streams": 154,
+     "first_heard": "2024-10-07"
+    },
+    {
+     "track": "Crooked Letters",
+     "artist": "The Quavey Orchard",
+     "streams": 126,
+     "first_heard": "2024-11-19"
+    },
+    {
+     "track": "Faded Rivers",
+     "artist": "The Grolumpol Atlas",
+     "streams": 100,
+     "first_heard": "2024-09-02"
+    },
+    {
+     "track": "Silver Shadows",
+     "artist": "Eladra Parade",
+     "streams": 94,
+     "first_heard": "2024-10-02"
+    },
+    {
+     "track": "Glass Rooftops",
+     "artist": "Quadraela Parade",
+     "streams": 91,
+     "first_heard": "2024-10-21"
+    }
+   ],
+   "top_artists": [
+    {
+     "artist": "Bryvel Signal",
+     "streams": 310,
+     "minutes": 896,
+     "share": 0.0506,
+     "top_track": "Faded Postcards",
+     "first_heard": "2024-10-07",
+     "cumulative": [
+      0,
+      0,
+      0,
+      0,
+      126,
+      258,
+      310
+     ]
+    },
+    {
+     "artist": "The Quavey Orchard",
+     "streams": 241,
+     "minutes": 701,
+     "share": 0.0393,
+     "top_track": "Crooked Letters",
+     "first_heard": "2024-11-18",
+     "cumulative": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      52,
+      241
+     ]
+    },
+    {
+     "artist": "Eladra Parade",
+     "streams": 215,
+     "minutes": 720,
+     "share": 0.0351,
+     "top_track": "Silver Shadows",
+     "first_heard": "2024-10-01",
+     "cumulative": [
+      0,
+      0,
+      0,
+      0,
+      122,
+      170,
+      215
+     ]
+    },
+    {
+     "artist": "Lumith Orchard",
+     "streams": 184,
+     "minutes": 592,
+     "share": 0.03,
+     "top_track": "Faded Letters",
+     "first_heard": "2024-06-03",
+     "cumulative": [
+      9,
+      49,
+      88,
+      149,
+      157,
+      172,
+      184
+     ]
+    },
+    {
+     "artist": "The Grolumpol Atlas",
+     "streams": 183,
+     "minutes": 550,
+     "share": 0.0298,
+     "top_track": "Faded Rivers",
+     "first_heard": "2024-09-02",
+     "cumulative": [
+      0,
+      0,
+      0,
+      149,
+      166,
+      178,
+      183
+     ]
+    }
+   ],
+   "monthly": [
+    {
+     "month": "2024-06",
+     "minutes": 2489,
+     "streams": 766
+    },
+    {
+     "month": "2024-07",
+     "minutes": 2453,
+     "streams": 768
+    },
+    {
+     "month": "2024-08",
+     "minutes": 2375,
+     "streams": 735
+    },
+    {
+     "month": "2024-09",
+     "minutes": 2487,
+     "streams": 784
+    },
+    {
+     "month": "2024-10",
+     "minutes": 2642,
+     "streams": 828
+    },
+    {
+     "month": "2024-11",
+     "minutes": 3500,
+     "streams": 1128
+    },
+    {
+     "month": "2024-12",
+     "minutes": 3563,
+     "streams": 1123
+    }
+   ],
+   "clock": [
+    [
+     21,
+     18,
+     2,
+     0,
+     0,
+     2,
+     13,
+     50,
+     61,
+     49,
+     40,
+     23,
+     51,
+     52,
+     49,
+     23,
+     1,
+     24,
+     70,
+     67,
+     65,
+     68,
+     76,
+     69
+    ],
+    [
+     41,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     37,
+     44,
+     60,
+     38,
+     48,
+     65,
+     7,
+     32,
+     57,
+     75,
+     78,
+     44,
+     31,
+     20,
+     14,
+     36
+    ],
+    [
+     40,
+     6,
+     0,
+     0,
+     0,
+     7,
+     22,
+     78,
+     92,
+     66,
+     43,
+     20,
+     14,
+     39,
+     33,
+     44,
+     40,
+     16,
+     75,
+     58,
+     12,
+     27,
+     38,
+     6
+    ],
+    [
+     18,
+     20,
+     0,
+     0,
+     0,
+     1,
+     36,
+     83,
+     90,
+     32,
+     26,
+     14,
+     53,
+     58,
+     45,
+     32,
+     44,
+     51,
+     69,
+     54,
+     41,
+     41,
+     105,
+     48
+    ],
+    [
+     45,
+     2,
+     0,
+     0,
+     0,
+     3,
+     14,
+     34,
+     105,
+     100,
+     43,
+     32,
+     59,
+     34,
+     31,
+     26,
+     37,
+     60,
+     63,
+     22,
+     50,
+     58,
+     60,
+     47
+    ],
+    [
+     71,
+     66,
+     46,
+     14,
+     0,
+     0,
+     0,
+     4,
+     16,
+     52,
+     51,
+     89,
+     83,
+     36,
+     35,
+     32,
+     70,
+     70,
+     81,
+     66,
+     57,
+     51,
+     59,
+     88
+    ],
+    [
+     47,
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     49,
+     35,
+     16,
+     57,
+     53,
+     60,
+     37,
+     37,
+     41,
+     28,
+     20,
+     38,
+     67,
+     67,
+     15,
+     35
+    ]
+   ],
+   "completion": {
+    "total_plays": 6845,
+    "real_listen_rate": 0.8958,
+    "skip_rate": 0.2031,
+    "completion_rate": 0.7641
+   }
+  },
+  {
+   "year": 2025,
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "partial_start": false,
+   "partial_end": false,
+   "is_first_year": false,
+   "total_streams": 10567,
+   "total_minutes": 34342,
+   "active_days": 348,
+   "artist_count": 463,
+   "track_count": 2323,
+   "tracks_played_once": 986,
+   "new_artists": 226,
+   "new_track_rate": 0.1537,
+   "top10_share": 0.2756,
+   "night_share": 0.4115,
+   "daily": [
+    {
+     "date": "2025-01-01",
+     "streams": 22
+    },
+    {
+     "date": "2025-01-02",
+     "streams": 81
+    },
+    {
+     "date": "2025-01-03",
+     "streams": 34
+    },
+    {
+     "date": "2025-01-04",
+     "streams": 62
+    },
+    {
+     "date": "2025-01-05",
+     "streams": 71
+    },
+    {
+     "date": "2025-01-06",
+     "streams": 34
+    },
+    {
+     "date": "2025-01-07",
+     "streams": 45
+    },
+    {
+     "date": "2025-01-08",
+     "streams": 53
+    },
+    {
+     "date": "2025-01-09",
+     "streams": 39
+    },
+    {
+     "date": "2025-01-10",
+     "streams": 34
+    },
+    {
+     "date": "2025-01-11",
+     "streams": 33
+    },
+    {
+     "date": "2025-01-12",
+     "streams": 30
+    },
+    {
+     "date": "2025-01-13",
+     "streams": 34
+    },
+    {
+     "date": "2025-01-14",
+     "streams": 44
+    },
+    {
+     "date": "2025-01-15",
+     "streams": 53
+    },
+    {
+     "date": "2025-01-16",
+     "streams": 37
+    },
+    {
+     "date": "2025-01-17",
+     "streams": 44
+    },
+    {
+     "date": "2025-01-18",
+     "streams": 21
+    },
+    {
+     "date": "2025-01-19",
+     "streams": 46
+    },
+    {
+     "date": "2025-01-20",
+     "streams": 31
+    },
+    {
+     "date": "2025-01-21",
+     "streams": 39
+    },
+    {
+     "date": "2025-01-22",
+     "streams": 22
+    },
+    {
+     "date": "2025-01-23",
+     "streams": 44
+    },
+    {
+     "date": "2025-01-24",
+     "streams": 14
+    },
+    {
+     "date": "2025-01-25",
+     "streams": 27
+    },
+    {
+     "date": "2025-01-26",
+     "streams": 22
+    },
+    {
+     "date": "2025-01-27",
+     "streams": 44
+    },
+    {
+     "date": "2025-01-28",
+     "streams": 34
+    },
+    {
+     "date": "2025-01-29",
+     "streams": 2
+    },
+    {
+     "date": "2025-01-30",
+     "streams": 31
+    },
+    {
+     "date": "2025-01-31",
+     "streams": 22
+    },
+    {
+     "date": "2025-02-01",
+     "streams": 64
+    },
+    {
+     "date": "2025-02-02",
+     "streams": 36
+    },
+    {
+     "date": "2025-02-03",
+     "streams": 21
+    },
+    {
+     "date": "2025-02-04",
+     "streams": 37
+    },
+    {
+     "date": "2025-02-05",
+     "streams": 49
+    },
+    {
+     "date": "2025-02-06",
+     "streams": 42
+    },
+    {
+     "date": "2025-02-07",
+     "streams": 27
+    },
+    {
+     "date": "2025-02-08",
+     "streams": 13
+    },
+    {
+     "date": "2025-02-09",
+     "streams": 11
+    },
+    {
+     "date": "2025-02-10",
+     "streams": 49
+    },
+    {
+     "date": "2025-02-11",
+     "streams": 62
+    },
+    {
+     "date": "2025-02-12",
+     "streams": 12
+    },
+    {
+     "date": "2025-02-13",
+     "streams": 22
+    },
+    {
+     "date": "2025-02-14",
+     "streams": 39
+    },
+    {
+     "date": "2025-02-15",
+     "streams": 34
+    },
+    {
+     "date": "2025-02-16",
+     "streams": 34
+    },
+    {
+     "date": "2025-02-17",
+     "streams": 29
+    },
+    {
+     "date": "2025-02-18",
+     "streams": 26
+    },
+    {
+     "date": "2025-02-19",
+     "streams": 29
+    },
+    {
+     "date": "2025-02-20",
+     "streams": 55
+    },
+    {
+     "date": "2025-02-21",
+     "streams": 30
+    },
+    {
+     "date": "2025-02-22",
+     "streams": 20
+    },
+    {
+     "date": "2025-02-23",
+     "streams": 30
+    },
+    {
+     "date": "2025-02-24",
+     "streams": 51
+    },
+    {
+     "date": "2025-02-25",
+     "streams": 27
+    },
+    {
+     "date": "2025-02-26",
+     "streams": 31
+    },
+    {
+     "date": "2025-02-27",
+     "streams": 40
+    },
+    {
+     "date": "2025-02-28",
+     "streams": 51
+    },
+    {
+     "date": "2025-03-01",
+     "streams": 31
+    },
+    {
+     "date": "2025-03-02",
+     "streams": 11
+    },
+    {
+     "date": "2025-03-03",
+     "streams": 25
+    },
+    {
+     "date": "2025-03-04",
+     "streams": 22
+    },
+    {
+     "date": "2025-03-05",
+     "streams": 17
+    },
+    {
+     "date": "2025-03-06",
+     "streams": 18
+    },
+    {
+     "date": "2025-03-07",
+     "streams": 72
+    },
+    {
+     "date": "2025-03-08",
+     "streams": 65
+    },
+    {
+     "date": "2025-03-09",
+     "streams": 47
+    },
+    {
+     "date": "2025-03-10",
+     "streams": 31
+    },
+    {
+     "date": "2025-03-11",
+     "streams": 27
+    },
+    {
+     "date": "2025-03-12",
+     "streams": 25
+    },
+    {
+     "date": "2025-03-13",
+     "streams": 26
+    },
+    {
+     "date": "2025-03-14",
+     "streams": 12
+    },
+    {
+     "date": "2025-03-15",
+     "streams": 11
+    },
+    {
+     "date": "2025-03-16",
+     "streams": 45
+    },
+    {
+     "date": "2025-03-17",
+     "streams": 28
+    },
+    {
+     "date": "2025-03-18",
+     "streams": 16
+    },
+    {
+     "date": "2025-03-19",
+     "streams": 17
+    },
+    {
+     "date": "2025-03-20",
+     "streams": 32
+    },
+    {
+     "date": "2025-03-21",
+     "streams": 54
+    },
+    {
+     "date": "2025-03-22",
+     "streams": 0
+    },
+    {
+     "date": "2025-03-23",
+     "streams": 11
+    },
+    {
+     "date": "2025-03-24",
+     "streams": 29
+    },
+    {
+     "date": "2025-03-25",
+     "streams": 16
+    },
+    {
+     "date": "2025-03-26",
+     "streams": 28
+    },
+    {
+     "date": "2025-03-27",
+     "streams": 76
+    },
+    {
+     "date": "2025-03-28",
+     "streams": 53
+    },
+    {
+     "date": "2025-03-29",
+     "streams": 17
+    },
+    {
+     "date": "2025-03-30",
+     "streams": 0
+    },
+    {
+     "date": "2025-03-31",
+     "streams": 20
+    },
+    {
+     "date": "2025-04-01",
+     "streams": 17
+    },
+    {
+     "date": "2025-04-02",
+     "streams": 45
+    },
+    {
+     "date": "2025-04-03",
+     "streams": 19
+    },
+    {
+     "date": "2025-04-04",
+     "streams": 47
+    },
+    {
+     "date": "2025-04-05",
+     "streams": 28
+    },
+    {
+     "date": "2025-04-06",
+     "streams": 11
+    },
+    {
+     "date": "2025-04-07",
+     "streams": 23
+    },
+    {
+     "date": "2025-04-08",
+     "streams": 17
+    },
+    {
+     "date": "2025-04-09",
+     "streams": 21
+    },
+    {
+     "date": "2025-04-10",
+     "streams": 0
+    },
+    {
+     "date": "2025-04-11",
+     "streams": 29
+    },
+    {
+     "date": "2025-04-12",
+     "streams": 0
+    },
+    {
+     "date": "2025-04-13",
+     "streams": 29
+    },
+    {
+     "date": "2025-04-14",
+     "streams": 13
+    },
+    {
+     "date": "2025-04-15",
+     "streams": 42
+    },
+    {
+     "date": "2025-04-16",
+     "streams": 27
+    },
+    {
+     "date": "2025-04-17",
+     "streams": 20
+    },
+    {
+     "date": "2025-04-18",
+     "streams": 39
+    },
+    {
+     "date": "2025-04-19",
+     "streams": 28
+    },
+    {
+     "date": "2025-04-20",
+     "streams": 29
+    },
+    {
+     "date": "2025-04-21",
+     "streams": 60
+    },
+    {
+     "date": "2025-04-22",
+     "streams": 39
+    },
+    {
+     "date": "2025-04-23",
+     "streams": 15
+    },
+    {
+     "date": "2025-04-24",
+     "streams": 40
+    },
+    {
+     "date": "2025-04-25",
+     "streams": 36
+    },
+    {
+     "date": "2025-04-26",
+     "streams": 23
+    },
+    {
+     "date": "2025-04-27",
+     "streams": 0
+    },
+    {
+     "date": "2025-04-28",
+     "streams": 14
+    },
+    {
+     "date": "2025-04-29",
+     "streams": 41
+    },
+    {
+     "date": "2025-04-30",
+     "streams": 17
+    },
+    {
+     "date": "2025-05-01",
+     "streams": 44
+    },
+    {
+     "date": "2025-05-02",
+     "streams": 15
+    },
+    {
+     "date": "2025-05-03",
+     "streams": 35
+    },
+    {
+     "date": "2025-05-04",
+     "streams": 10
+    },
+    {
+     "date": "2025-05-05",
+     "streams": 47
+    },
+    {
+     "date": "2025-05-06",
+     "streams": 9
+    },
+    {
+     "date": "2025-05-07",
+     "streams": 11
+    },
+    {
+     "date": "2025-05-08",
+     "streams": 15
+    },
+    {
+     "date": "2025-05-09",
+     "streams": 25
+    },
+    {
+     "date": "2025-05-10",
+     "streams": 20
+    },
+    {
+     "date": "2025-05-11",
+     "streams": 52
+    },
+    {
+     "date": "2025-05-12",
+     "streams": 15
+    },
+    {
+     "date": "2025-05-13",
+     "streams": 31
+    },
+    {
+     "date": "2025-05-14",
+     "streams": 7
+    },
+    {
+     "date": "2025-05-15",
+     "streams": 0
+    },
+    {
+     "date": "2025-05-16",
+     "streams": 41
+    },
+    {
+     "date": "2025-05-17",
+     "streams": 44
+    },
+    {
+     "date": "2025-05-18",
+     "streams": 39
+    },
+    {
+     "date": "2025-05-19",
+     "streams": 54
+    },
+    {
+     "date": "2025-05-20",
+     "streams": 19
+    },
+    {
+     "date": "2025-05-21",
+     "streams": 36
+    },
+    {
+     "date": "2025-05-22",
+     "streams": 40
+    },
+    {
+     "date": "2025-05-23",
+     "streams": 20
+    },
+    {
+     "date": "2025-05-24",
+     "streams": 38
+    },
+    {
+     "date": "2025-05-25",
+     "streams": 14
+    },
+    {
+     "date": "2025-05-26",
+     "streams": 0
+    },
+    {
+     "date": "2025-05-27",
+     "streams": 0
+    },
+    {
+     "date": "2025-05-28",
+     "streams": 31
+    },
+    {
+     "date": "2025-05-29",
+     "streams": 42
+    },
+    {
+     "date": "2025-05-30",
+     "streams": 0
+    },
+    {
+     "date": "2025-05-31",
+     "streams": 21
+    },
+    {
+     "date": "2025-06-01",
+     "streams": 12
+    },
+    {
+     "date": "2025-06-02",
+     "streams": 22
+    },
+    {
+     "date": "2025-06-03",
+     "streams": 12
+    },
+    {
+     "date": "2025-06-04",
+     "streams": 26
+    },
+    {
+     "date": "2025-06-05",
+     "streams": 13
+    },
+    {
+     "date": "2025-06-06",
+     "streams": 19
+    },
+    {
+     "date": "2025-06-07",
+     "streams": 28
+    },
+    {
+     "date": "2025-06-08",
+     "streams": 25
+    },
+    {
+     "date": "2025-06-09",
+     "streams": 21
+    },
+    {
+     "date": "2025-06-10",
+     "streams": 20
+    },
+    {
+     "date": "2025-06-11",
+     "streams": 16
+    },
+    {
+     "date": "2025-06-12",
+     "streams": 11
+    },
+    {
+     "date": "2025-06-13",
+     "streams": 31
+    },
+    {
+     "date": "2025-06-14",
+     "streams": 0
+    },
+    {
+     "date": "2025-06-15",
+     "streams": 23
+    },
+    {
+     "date": "2025-06-16",
+     "streams": 18
+    },
+    {
+     "date": "2025-06-17",
+     "streams": 27
+    },
+    {
+     "date": "2025-06-18",
+     "streams": 58
+    },
+    {
+     "date": "2025-06-19",
+     "streams": 32
+    },
+    {
+     "date": "2025-06-20",
+     "streams": 44
+    },
+    {
+     "date": "2025-06-21",
+     "streams": 31
+    },
+    {
+     "date": "2025-06-22",
+     "streams": 43
+    },
+    {
+     "date": "2025-06-23",
+     "streams": 9
+    },
+    {
+     "date": "2025-06-24",
+     "streams": 23
+    },
+    {
+     "date": "2025-06-25",
+     "streams": 25
+    },
+    {
+     "date": "2025-06-26",
+     "streams": 25
+    },
+    {
+     "date": "2025-06-27",
+     "streams": 21
+    },
+    {
+     "date": "2025-06-28",
+     "streams": 17
+    },
+    {
+     "date": "2025-06-29",
+     "streams": 8
+    },
+    {
+     "date": "2025-06-30",
+     "streams": 12
+    },
+    {
+     "date": "2025-07-01",
+     "streams": 18
+    },
+    {
+     "date": "2025-07-02",
+     "streams": 13
+    },
+    {
+     "date": "2025-07-03",
+     "streams": 34
+    },
+    {
+     "date": "2025-07-04",
+     "streams": 25
+    },
+    {
+     "date": "2025-07-05",
+     "streams": 7
+    },
+    {
+     "date": "2025-07-06",
+     "streams": 7
+    },
+    {
+     "date": "2025-07-07",
+     "streams": 23
+    },
+    {
+     "date": "2025-07-08",
+     "streams": 17
+    },
+    {
+     "date": "2025-07-09",
+     "streams": 20
+    },
+    {
+     "date": "2025-07-10",
+     "streams": 24
+    },
+    {
+     "date": "2025-07-11",
+     "streams": 14
+    },
+    {
+     "date": "2025-07-12",
+     "streams": 13
+    },
+    {
+     "date": "2025-07-13",
+     "streams": 0
+    },
+    {
+     "date": "2025-07-14",
+     "streams": 47
+    },
+    {
+     "date": "2025-07-15",
+     "streams": 11
+    },
+    {
+     "date": "2025-07-16",
+     "streams": 13
+    },
+    {
+     "date": "2025-07-17",
+     "streams": 19
+    },
+    {
+     "date": "2025-07-18",
+     "streams": 34
+    },
+    {
+     "date": "2025-07-19",
+     "streams": 31
+    },
+    {
+     "date": "2025-07-20",
+     "streams": 16
+    },
+    {
+     "date": "2025-07-21",
+     "streams": 51
+    },
+    {
+     "date": "2025-07-22",
+     "streams": 18
+    },
+    {
+     "date": "2025-07-23",
+     "streams": 16
+    },
+    {
+     "date": "2025-07-24",
+     "streams": 29
+    },
+    {
+     "date": "2025-07-25",
+     "streams": 19
+    },
+    {
+     "date": "2025-07-26",
+     "streams": 10
+    },
+    {
+     "date": "2025-07-27",
+     "streams": 30
+    },
+    {
+     "date": "2025-07-28",
+     "streams": 38
+    },
+    {
+     "date": "2025-07-29",
+     "streams": 33
+    },
+    {
+     "date": "2025-07-30",
+     "streams": 26
+    },
+    {
+     "date": "2025-07-31",
+     "streams": 8
+    },
+    {
+     "date": "2025-08-01",
+     "streams": 50
+    },
+    {
+     "date": "2025-08-02",
+     "streams": 10
+    },
+    {
+     "date": "2025-08-03",
+     "streams": 12
+    },
+    {
+     "date": "2025-08-04",
+     "streams": 51
+    },
+    {
+     "date": "2025-08-05",
+     "streams": 18
+    },
+    {
+     "date": "2025-08-06",
+     "streams": 46
+    },
+    {
+     "date": "2025-08-07",
+     "streams": 49
+    },
+    {
+     "date": "2025-08-08",
+     "streams": 62
+    },
+    {
+     "date": "2025-08-09",
+     "streams": 51
+    },
+    {
+     "date": "2025-08-10",
+     "streams": 17
+    },
+    {
+     "date": "2025-08-11",
+     "streams": 21
+    },
+    {
+     "date": "2025-08-12",
+     "streams": 11
+    },
+    {
+     "date": "2025-08-13",
+     "streams": 12
+    },
+    {
+     "date": "2025-08-14",
+     "streams": 14
+    },
+    {
+     "date": "2025-08-15",
+     "streams": 26
+    },
+    {
+     "date": "2025-08-16",
+     "streams": 15
+    },
+    {
+     "date": "2025-08-17",
+     "streams": 17
+    },
+    {
+     "date": "2025-08-18",
+     "streams": 19
+    },
+    {
+     "date": "2025-08-19",
+     "streams": 31
+    },
+    {
+     "date": "2025-08-20",
+     "streams": 38
+    },
+    {
+     "date": "2025-08-21",
+     "streams": 20
+    },
+    {
+     "date": "2025-08-22",
+     "streams": 24
+    },
+    {
+     "date": "2025-08-23",
+     "streams": 18
+    },
+    {
+     "date": "2025-08-24",
+     "streams": 16
+    },
+    {
+     "date": "2025-08-25",
+     "streams": 0
+    },
+    {
+     "date": "2025-08-26",
+     "streams": 14
+    },
+    {
+     "date": "2025-08-27",
+     "streams": 23
+    },
+    {
+     "date": "2025-08-28",
+     "streams": 27
+    },
+    {
+     "date": "2025-08-29",
+     "streams": 20
+    },
+    {
+     "date": "2025-08-30",
+     "streams": 46
+    },
+    {
+     "date": "2025-08-31",
+     "streams": 16
+    },
+    {
+     "date": "2025-09-01",
+     "streams": 30
+    },
+    {
+     "date": "2025-09-02",
+     "streams": 27
+    },
+    {
+     "date": "2025-09-03",
+     "streams": 48
+    },
+    {
+     "date": "2025-09-04",
+     "streams": 39
+    },
+    {
+     "date": "2025-09-05",
+     "streams": 36
+    },
+    {
+     "date": "2025-09-06",
+     "streams": 12
+    },
+    {
+     "date": "2025-09-07",
+     "streams": 51
+    },
+    {
+     "date": "2025-09-08",
+     "streams": 36
+    },
+    {
+     "date": "2025-09-09",
+     "streams": 24
+    },
+    {
+     "date": "2025-09-10",
+     "streams": 19
+    },
+    {
+     "date": "2025-09-11",
+     "streams": 43
+    },
+    {
+     "date": "2025-09-12",
+     "streams": 39
+    },
+    {
+     "date": "2025-09-13",
+     "streams": 18
+    },
+    {
+     "date": "2025-09-14",
+     "streams": 27
+    },
+    {
+     "date": "2025-09-15",
+     "streams": 18
+    },
+    {
+     "date": "2025-09-16",
+     "streams": 0
+    },
+    {
+     "date": "2025-09-17",
+     "streams": 14
+    },
+    {
+     "date": "2025-09-18",
+     "streams": 25
+    },
+    {
+     "date": "2025-09-19",
+     "streams": 24
+    },
+    {
+     "date": "2025-09-20",
+     "streams": 15
+    },
+    {
+     "date": "2025-09-21",
+     "streams": 17
+    },
+    {
+     "date": "2025-09-22",
+     "streams": 41
+    },
+    {
+     "date": "2025-09-23",
+     "streams": 27
+    },
+    {
+     "date": "2025-09-24",
+     "streams": 16
+    },
+    {
+     "date": "2025-09-25",
+     "streams": 36
+    },
+    {
+     "date": "2025-09-26",
+     "streams": 23
+    },
+    {
+     "date": "2025-09-27",
+     "streams": 11
+    },
+    {
+     "date": "2025-09-28",
+     "streams": 19
+    },
+    {
+     "date": "2025-09-29",
+     "streams": 29
+    },
+    {
+     "date": "2025-09-30",
+     "streams": 37
+    },
+    {
+     "date": "2025-10-01",
+     "streams": 47
+    },
+    {
+     "date": "2025-10-02",
+     "streams": 15
+    },
+    {
+     "date": "2025-10-03",
+     "streams": 30
+    },
+    {
+     "date": "2025-10-04",
+     "streams": 64
+    },
+    {
+     "date": "2025-10-05",
+     "streams": 9
+    },
+    {
+     "date": "2025-10-06",
+     "streams": 26
+    },
+    {
+     "date": "2025-10-07",
+     "streams": 41
+    },
+    {
+     "date": "2025-10-08",
+     "streams": 16
+    },
+    {
+     "date": "2025-10-09",
+     "streams": 23
+    },
+    {
+     "date": "2025-10-10",
+     "streams": 28
+    },
+    {
+     "date": "2025-10-11",
+     "streams": 17
+    },
+    {
+     "date": "2025-10-12",
+     "streams": 17
+    },
+    {
+     "date": "2025-10-13",
+     "streams": 48
+    },
+    {
+     "date": "2025-10-14",
+     "streams": 39
+    },
+    {
+     "date": "2025-10-15",
+     "streams": 30
+    },
+    {
+     "date": "2025-10-16",
+     "streams": 25
+    },
+    {
+     "date": "2025-10-17",
+     "streams": 0
+    },
+    {
+     "date": "2025-10-18",
+     "streams": 20
+    },
+    {
+     "date": "2025-10-19",
+     "streams": 33
+    },
+    {
+     "date": "2025-10-20",
+     "streams": 22
+    },
+    {
+     "date": "2025-10-21",
+     "streams": 28
+    },
+    {
+     "date": "2025-10-22",
+     "streams": 11
+    },
+    {
+     "date": "2025-10-23",
+     "streams": 39
+    },
+    {
+     "date": "2025-10-24",
+     "streams": 47
+    },
+    {
+     "date": "2025-10-25",
+     "streams": 14
+    },
+    {
+     "date": "2025-10-26",
+     "streams": 11
+    },
+    {
+     "date": "2025-10-27",
+     "streams": 53
+    },
+    {
+     "date": "2025-10-28",
+     "streams": 26
+    },
+    {
+     "date": "2025-10-29",
+     "streams": 16
+    },
+    {
+     "date": "2025-10-30",
+     "streams": 24
+    },
+    {
+     "date": "2025-10-31",
+     "streams": 28
+    },
+    {
+     "date": "2025-11-01",
+     "streams": 30
+    },
+    {
+     "date": "2025-11-02",
+     "streams": 18
+    },
+    {
+     "date": "2025-11-03",
+     "streams": 52
+    },
+    {
+     "date": "2025-11-04",
+     "streams": 0
+    },
+    {
+     "date": "2025-11-05",
+     "streams": 12
+    },
+    {
+     "date": "2025-11-06",
+     "streams": 66
+    },
+    {
+     "date": "2025-11-07",
+     "streams": 26
+    },
+    {
+     "date": "2025-11-08",
+     "streams": 79
+    },
+    {
+     "date": "2025-11-09",
+     "streams": 41
+    },
+    {
+     "date": "2025-11-10",
+     "streams": 56
+    },
+    {
+     "date": "2025-11-11",
+     "streams": 46
+    },
+    {
+     "date": "2025-11-12",
+     "streams": 35
+    },
+    {
+     "date": "2025-11-13",
+     "streams": 64
+    },
+    {
+     "date": "2025-11-14",
+     "streams": 75
+    },
+    {
+     "date": "2025-11-15",
+     "streams": 32
+    },
+    {
+     "date": "2025-11-16",
+     "streams": 24
+    },
+    {
+     "date": "2025-11-17",
+     "streams": 29
+    },
+    {
+     "date": "2025-11-18",
+     "streams": 23
+    },
+    {
+     "date": "2025-11-19",
+     "streams": 45
+    },
+    {
+     "date": "2025-11-20",
+     "streams": 33
+    },
+    {
+     "date": "2025-11-21",
+     "streams": 75
+    },
+    {
+     "date": "2025-11-22",
+     "streams": 29
+    },
+    {
+     "date": "2025-11-23",
+     "streams": 45
+    },
+    {
+     "date": "2025-11-24",
+     "streams": 43
+    },
+    {
+     "date": "2025-11-25",
+     "streams": 32
+    },
+    {
+     "date": "2025-11-26",
+     "streams": 6
+    },
+    {
+     "date": "2025-11-27",
+     "streams": 20
+    },
+    {
+     "date": "2025-11-28",
+     "streams": 49
+    },
+    {
+     "date": "2025-11-29",
+     "streams": 28
+    },
+    {
+     "date": "2025-11-30",
+     "streams": 25
+    },
+    {
+     "date": "2025-12-01",
+     "streams": 27
+    },
+    {
+     "date": "2025-12-02",
+     "streams": 47
+    },
+    {
+     "date": "2025-12-03",
+     "streams": 24
+    },
+    {
+     "date": "2025-12-04",
+     "streams": 35
+    },
+    {
+     "date": "2025-12-05",
+     "streams": 76
+    },
+    {
+     "date": "2025-12-06",
+     "streams": 0
+    },
+    {
+     "date": "2025-12-07",
+     "streams": 34
+    },
+    {
+     "date": "2025-12-08",
+     "streams": 32
+    },
+    {
+     "date": "2025-12-09",
+     "streams": 22
+    },
+    {
+     "date": "2025-12-10",
+     "streams": 14
+    },
+    {
+     "date": "2025-12-11",
+     "streams": 58
+    },
+    {
+     "date": "2025-12-12",
+     "streams": 27
+    },
+    {
+     "date": "2025-12-13",
+     "streams": 17
+    },
+    {
+     "date": "2025-12-14",
+     "streams": 34
+    },
+    {
+     "date": "2025-12-15",
+     "streams": 71
+    },
+    {
+     "date": "2025-12-16",
+     "streams": 25
+    },
+    {
+     "date": "2025-12-17",
+     "streams": 19
+    },
+    {
+     "date": "2025-12-18",
+     "streams": 39
+    },
+    {
+     "date": "2025-12-19",
+     "streams": 66
+    },
+    {
+     "date": "2025-12-20",
+     "streams": 25
+    },
+    {
+     "date": "2025-12-21",
+     "streams": 21
+    },
+    {
+     "date": "2025-12-22",
+     "streams": 52
+    },
+    {
+     "date": "2025-12-23",
+     "streams": 27
+    },
+    {
+     "date": "2025-12-24",
+     "streams": 13
+    },
+    {
+     "date": "2025-12-25",
+     "streams": 42
+    },
+    {
+     "date": "2025-12-26",
+     "streams": 48
+    },
+    {
+     "date": "2025-12-27",
+     "streams": 0
+    },
+    {
+     "date": "2025-12-28",
+     "streams": 42
+    },
+    {
+     "date": "2025-12-29",
+     "streams": 28
+    },
+    {
+     "date": "2025-12-30",
+     "streams": 45
+    },
+    {
+     "date": "2025-12-31",
+     "streams": 95
+    }
+   ],
+   "first_stream": {
+    "date": "2025-01-01",
+    "time": "12:49",
+    "track": "Distant Postcards",
+    "artist": "Umepol Lanterns"
+   },
+   "top_day": {
+    "date": "2025-12-31",
+    "streams": 95,
+    "minutes": 330
+   },
+   "longest_run": {
+    "days": 80,
+    "start": "2025-01-01",
+    "end": "2025-03-21"
+   },
+   "top_tracks": [
+    {
+     "track": "Glass Postcards",
+     "artist": "Veypolkes Motel",
+     "streams": 222,
+     "first_heard": "2025-02-24"
+    },
+    {
+     "track": "Crooked Fireflies",
+     "artist": "The Morpolbry Motel",
+     "streams": 203,
+     "first_heard": "2024-08-14"
+    },
+    {
+     "track": "Late Gardens",
+     "artist": "The Umenar Tide",
+     "streams": 123,
+     "first_heard": "2025-08-26"
+    },
+    {
+     "track": "Slow Satellites",
+     "artist": "Lumkes",
+     "streams": 105,
+     "first_heard": "2024-06-01"
+    },
+    {
+     "track": "Second Shadows",
+     "artist": "Elaono",
+     "streams": 96,
+     "first_heard": "2024-07-29"
+    }
+   ],
+   "top_artists": [
+    {
+     "artist": "The Morpolbry Motel",
+     "streams": 593,
+     "minutes": 1940,
+     "share": 0.0561,
+     "top_track": "Crooked Fireflies",
+     "first_heard": "2024-08-14",
+     "cumulative": [
+      192,
+      368,
+      512,
+      529,
+      558,
+      567,
+      569,
+      571,
+      575,
+      583,
+      590,
+      593
+     ]
+    },
+    {
+     "artist": "Veypolkes Motel",
+     "streams": 469,
+     "minutes": 1689,
+     "share": 0.0444,
+     "top_track": "Glass Postcards",
+     "first_heard": "2025-02-24",
+     "cumulative": [
+      0,
+      12,
+      54,
+      109,
+      135,
+      194,
+      267,
+      394,
+      422,
+      431,
+      452,
+      469
+     ]
+    },
+    {
+     "artist": "Lumkes",
+     "streams": 313,
+     "minutes": 982,
+     "share": 0.0296,
+     "top_track": "Slow Satellites",
+     "first_heard": "2024-06-01",
+     "cumulative": [
+      35,
+      73,
+      112,
+      144,
+      170,
+      187,
+      192,
+      199,
+      212,
+      232,
+      283,
+      313
+     ]
+    },
+    {
+     "artist": "Elaono",
+     "streams": 307,
+     "minutes": 970,
+     "share": 0.0291,
+     "top_track": "Second Shadows",
+     "first_heard": "2024-07-29",
+     "cumulative": [
+      14,
+      17,
+      23,
+      59,
+      78,
+      92,
+      137,
+      170,
+      240,
+      251,
+      278,
+      307
+     ]
+    },
+    {
+     "artist": "Slow Grosol",
+     "streams": 255,
+     "minutes": 780,
+     "share": 0.0241,
+     "top_track": "Paper Stations",
+     "first_heard": "2024-10-21",
+     "cumulative": [
+      46,
+      78,
+      115,
+      153,
+      191,
+      206,
+      214,
+      218,
+      220,
+      232,
+      247,
+      255
+     ]
+    }
+   ],
+   "monthly": [
+    {
+     "month": "2025-01",
+     "minutes": 3650,
+     "streams": 1149
+    },
+    {
+     "month": "2025-02",
+     "minutes": 3046,
+     "streams": 971
+    },
+    {
+     "month": "2025-03",
+     "minutes": 2936,
+     "streams": 882
+    },
+    {
+     "month": "2025-04",
+     "minutes": 2582,
+     "streams": 769
+    },
+    {
+     "month": "2025-05",
+     "minutes": 2584,
+     "streams": 775
+    },
+    {
+     "month": "2025-06",
+     "minutes": 2163,
+     "streams": 672
+    },
+    {
+     "month": "2025-07",
+     "minutes": 2110,
+     "streams": 664
+    },
+    {
+     "month": "2025-08",
+     "minutes": 2607,
+     "streams": 794
+    },
+    {
+     "month": "2025-09",
+     "minutes": 2534,
+     "streams": 801
+    },
+    {
+     "month": "2025-10",
+     "minutes": 2861,
+     "streams": 847
+    },
+    {
+     "month": "2025-11",
+     "minutes": 3598,
+     "streams": 1138
+    },
+    {
+     "month": "2025-12",
+     "minutes": 3666,
+     "streams": 1105
+    }
+   ],
+   "clock": [
+    [
+     50,
+     17,
+     11,
+     0,
+     0,
+     9,
+     81,
+     61,
+     80,
+     165,
+     80,
+     135,
+     74,
+     143,
+     54,
+     62,
+     80,
+     88,
+     75,
+     60,
+     92,
+     79,
+     85,
+     96
+    ],
+    [
+     56,
+     1,
+     0,
+     0,
+     0,
+     5,
+     24,
+     90,
+     94,
+     131,
+     68,
+     64,
+     40,
+     107,
+     55,
+     70,
+     78,
+     82,
+     137,
+     106,
+     60,
+     50,
+     32,
+     29
+    ],
+    [
+     25,
+     17,
+     0,
+     0,
+     0,
+     14,
+     39,
+     60,
+     88,
+     64,
+     50,
+     22,
+     78,
+     78,
+     57,
+     79,
+     94,
+     95,
+     120,
+     137,
+     77,
+     55,
+     85,
+     48
+    ],
+    [
+     53,
+     8,
+     0,
+     0,
+     0,
+     0,
+     43,
+     53,
+     104,
+     157,
+     156,
+     24,
+     58,
+     57,
+     93,
+     82,
+     69,
+     86,
+     144,
+     131,
+     115,
+     98,
+     88,
+     75
+    ],
+    [
+     33,
+     19,
+     0,
+     0,
+     0,
+     0,
+     11,
+     68,
+     128,
+     121,
+     78,
+     96,
+     115,
+     109,
+     112,
+     107,
+     98,
+     90,
+     121,
+     117,
+     124,
+     119,
+     75,
+     83
+    ],
+    [
+     56,
+     46,
+     0,
+     28,
+     14,
+     0,
+     0,
+     12,
+     16,
+     55,
+     87,
+     67,
+     54,
+     24,
+     78,
+     77,
+     91,
+     103,
+     107,
+     122,
+     50,
+     98,
+     84,
+     54
+    ],
+    [
+     89,
+     19,
+     11,
+     20,
+     0,
+     0,
+     0,
+     12,
+     24,
+     45,
+     59,
+     63,
+     75,
+     105,
+     60,
+     56,
+     58,
+     73,
+     60,
+     100,
+     99,
+     48,
+     102,
+     110
+    ]
+   ],
+   "completion": {
+    "total_plays": 11749,
+    "real_listen_rate": 0.8994,
+    "skip_rate": 0.1924,
+    "completion_rate": 0.7712
+   }
+  },
+  {
+   "year": 2026,
+   "start": "2026-01-02",
+   "end": "2026-11-30",
+   "partial_start": false,
+   "partial_end": true,
+   "is_first_year": false,
+   "total_streams": 9425,
+   "total_minutes": 30809,
+   "active_days": 321,
+   "artist_count": 670,
+   "track_count": 3019,
+   "tracks_played_once": 1501,
+   "new_artists": 228,
+   "new_track_rate": 0.1718,
+   "top10_share": 0.1472,
+   "night_share": 0.4093,
+   "daily": [
+    {
+     "date": "2026-01-02",
+     "streams": 35
+    },
+    {
+     "date": "2026-01-03",
+     "streams": 52
+    },
+    {
+     "date": "2026-01-04",
+     "streams": 30
+    },
+    {
+     "date": "2026-01-05",
+     "streams": 35
+    },
+    {
+     "date": "2026-01-06",
+     "streams": 35
+    },
+    {
+     "date": "2026-01-07",
+     "streams": 46
+    },
+    {
+     "date": "2026-01-08",
+     "streams": 21
+    },
+    {
+     "date": "2026-01-09",
+     "streams": 30
+    },
+    {
+     "date": "2026-01-10",
+     "streams": 0
+    },
+    {
+     "date": "2026-01-11",
+     "streams": 30
+    },
+    {
+     "date": "2026-01-12",
+     "streams": 28
+    },
+    {
+     "date": "2026-01-13",
+     "streams": 8
+    },
+    {
+     "date": "2026-01-14",
+     "streams": 43
+    },
+    {
+     "date": "2026-01-15",
+     "streams": 48
+    },
+    {
+     "date": "2026-01-16",
+     "streams": 116
+    },
+    {
+     "date": "2026-01-17",
+     "streams": 49
+    },
+    {
+     "date": "2026-01-18",
+     "streams": 0
+    },
+    {
+     "date": "2026-01-19",
+     "streams": 23
+    },
+    {
+     "date": "2026-01-20",
+     "streams": 59
+    },
+    {
+     "date": "2026-01-21",
+     "streams": 25
+    },
+    {
+     "date": "2026-01-22",
+     "streams": 35
+    },
+    {
+     "date": "2026-01-23",
+     "streams": 43
+    },
+    {
+     "date": "2026-01-24",
+     "streams": 67
+    },
+    {
+     "date": "2026-01-25",
+     "streams": 26
+    },
+    {
+     "date": "2026-01-26",
+     "streams": 50
+    },
+    {
+     "date": "2026-01-27",
+     "streams": 43
+    },
+    {
+     "date": "2026-01-28",
+     "streams": 16
+    },
+    {
+     "date": "2026-01-29",
+     "streams": 52
+    },
+    {
+     "date": "2026-01-30",
+     "streams": 39
+    },
+    {
+     "date": "2026-01-31",
+     "streams": 66
+    },
+    {
+     "date": "2026-02-01",
+     "streams": 20
+    },
+    {
+     "date": "2026-02-02",
+     "streams": 18
+    },
+    {
+     "date": "2026-02-03",
+     "streams": 41
+    },
+    {
+     "date": "2026-02-04",
+     "streams": 32
+    },
+    {
+     "date": "2026-02-05",
+     "streams": 26
+    },
+    {
+     "date": "2026-02-06",
+     "streams": 58
+    },
+    {
+     "date": "2026-02-07",
+     "streams": 23
+    },
+    {
+     "date": "2026-02-08",
+     "streams": 32
+    },
+    {
+     "date": "2026-02-09",
+     "streams": 23
+    },
+    {
+     "date": "2026-02-10",
+     "streams": 12
+    },
+    {
+     "date": "2026-02-11",
+     "streams": 24
+    },
+    {
+     "date": "2026-02-12",
+     "streams": 48
+    },
+    {
+     "date": "2026-02-13",
+     "streams": 22
+    },
+    {
+     "date": "2026-02-14",
+     "streams": 30
+    },
+    {
+     "date": "2026-02-15",
+     "streams": 24
+    },
+    {
+     "date": "2026-02-16",
+     "streams": 31
+    },
+    {
+     "date": "2026-02-17",
+     "streams": 30
+    },
+    {
+     "date": "2026-02-18",
+     "streams": 23
+    },
+    {
+     "date": "2026-02-19",
+     "streams": 22
+    },
+    {
+     "date": "2026-02-20",
+     "streams": 28
+    },
+    {
+     "date": "2026-02-21",
+     "streams": 51
+    },
+    {
+     "date": "2026-02-22",
+     "streams": 56
+    },
+    {
+     "date": "2026-02-23",
+     "streams": 17
+    },
+    {
+     "date": "2026-02-24",
+     "streams": 18
+    },
+    {
+     "date": "2026-02-25",
+     "streams": 59
+    },
+    {
+     "date": "2026-02-26",
+     "streams": 0
+    },
+    {
+     "date": "2026-02-27",
+     "streams": 27
+    },
+    {
+     "date": "2026-02-28",
+     "streams": 38
+    },
+    {
+     "date": "2026-03-01",
+     "streams": 29
+    },
+    {
+     "date": "2026-03-02",
+     "streams": 20
+    },
+    {
+     "date": "2026-03-03",
+     "streams": 24
+    },
+    {
+     "date": "2026-03-04",
+     "streams": 22
+    },
+    {
+     "date": "2026-03-05",
+     "streams": 32
+    },
+    {
+     "date": "2026-03-06",
+     "streams": 0
+    },
+    {
+     "date": "2026-03-07",
+     "streams": 18
+    },
+    {
+     "date": "2026-03-08",
+     "streams": 20
+    },
+    {
+     "date": "2026-03-09",
+     "streams": 18
+    },
+    {
+     "date": "2026-03-10",
+     "streams": 23
+    },
+    {
+     "date": "2026-03-11",
+     "streams": 71
+    },
+    {
+     "date": "2026-03-12",
+     "streams": 15
+    },
+    {
+     "date": "2026-03-13",
+     "streams": 41
+    },
+    {
+     "date": "2026-03-14",
+     "streams": 55
+    },
+    {
+     "date": "2026-03-15",
+     "streams": 5
+    },
+    {
+     "date": "2026-03-16",
+     "streams": 52
+    },
+    {
+     "date": "2026-03-17",
+     "streams": 35
+    },
+    {
+     "date": "2026-03-18",
+     "streams": 68
+    },
+    {
+     "date": "2026-03-19",
+     "streams": 23
+    },
+    {
+     "date": "2026-03-20",
+     "streams": 40
+    },
+    {
+     "date": "2026-03-21",
+     "streams": 15
+    },
+    {
+     "date": "2026-03-22",
+     "streams": 37
+    },
+    {
+     "date": "2026-03-23",
+     "streams": 15
+    },
+    {
+     "date": "2026-03-24",
+     "streams": 26
+    },
+    {
+     "date": "2026-03-25",
+     "streams": 31
+    },
+    {
+     "date": "2026-03-26",
+     "streams": 11
+    },
+    {
+     "date": "2026-03-27",
+     "streams": 43
+    },
+    {
+     "date": "2026-03-28",
+     "streams": 25
+    },
+    {
+     "date": "2026-03-29",
+     "streams": 32
+    },
+    {
+     "date": "2026-03-30",
+     "streams": 54
+    },
+    {
+     "date": "2026-03-31",
+     "streams": 33
+    },
+    {
+     "date": "2026-04-01",
+     "streams": 13
+    },
+    {
+     "date": "2026-04-02",
+     "streams": 20
+    },
+    {
+     "date": "2026-04-03",
+     "streams": 39
+    },
+    {
+     "date": "2026-04-04",
+     "streams": 0
+    },
+    {
+     "date": "2026-04-05",
+     "streams": 8
+    },
+    {
+     "date": "2026-04-06",
+     "streams": 37
+    },
+    {
+     "date": "2026-04-07",
+     "streams": 12
+    },
+    {
+     "date": "2026-04-08",
+     "streams": 33
+    },
+    {
+     "date": "2026-04-09",
+     "streams": 40
+    },
+    {
+     "date": "2026-04-10",
+     "streams": 0
+    },
+    {
+     "date": "2026-04-11",
+     "streams": 42
+    },
+    {
+     "date": "2026-04-12",
+     "streams": 31
+    },
+    {
+     "date": "2026-04-13",
+     "streams": 17
+    },
+    {
+     "date": "2026-04-14",
+     "streams": 26
+    },
+    {
+     "date": "2026-04-15",
+     "streams": 16
+    },
+    {
+     "date": "2026-04-16",
+     "streams": 27
+    },
+    {
+     "date": "2026-04-17",
+     "streams": 27
+    },
+    {
+     "date": "2026-04-18",
+     "streams": 36
+    },
+    {
+     "date": "2026-04-19",
+     "streams": 35
+    },
+    {
+     "date": "2026-04-20",
+     "streams": 16
+    },
+    {
+     "date": "2026-04-21",
+     "streams": 11
+    },
+    {
+     "date": "2026-04-22",
+     "streams": 24
+    },
+    {
+     "date": "2026-04-23",
+     "streams": 19
+    },
+    {
+     "date": "2026-04-24",
+     "streams": 33
+    },
+    {
+     "date": "2026-04-25",
+     "streams": 38
+    },
+    {
+     "date": "2026-04-26",
+     "streams": 30
+    },
+    {
+     "date": "2026-04-27",
+     "streams": 20
+    },
+    {
+     "date": "2026-04-28",
+     "streams": 25
+    },
+    {
+     "date": "2026-04-29",
+     "streams": 29
+    },
+    {
+     "date": "2026-04-30",
+     "streams": 25
+    },
+    {
+     "date": "2026-05-01",
+     "streams": 48
+    },
+    {
+     "date": "2026-05-02",
+     "streams": 37
+    },
+    {
+     "date": "2026-05-03",
+     "streams": 16
+    },
+    {
+     "date": "2026-05-04",
+     "streams": 30
+    },
+    {
+     "date": "2026-05-05",
+     "streams": 77
+    },
+    {
+     "date": "2026-05-06",
+     "streams": 44
+    },
+    {
+     "date": "2026-05-07",
+     "streams": 12
+    },
+    {
+     "date": "2026-05-08",
+     "streams": 17
+    },
+    {
+     "date": "2026-05-09",
+     "streams": 53
+    },
+    {
+     "date": "2026-05-10",
+     "streams": 19
+    },
+    {
+     "date": "2026-05-11",
+     "streams": 20
+    },
+    {
+     "date": "2026-05-12",
+     "streams": 19
+    },
+    {
+     "date": "2026-05-13",
+     "streams": 26
+    },
+    {
+     "date": "2026-05-14",
+     "streams": 25
+    },
+    {
+     "date": "2026-05-15",
+     "streams": 63
+    },
+    {
+     "date": "2026-05-16",
+     "streams": 21
+    },
+    {
+     "date": "2026-05-17",
+     "streams": 13
+    },
+    {
+     "date": "2026-05-18",
+     "streams": 0
+    },
+    {
+     "date": "2026-05-19",
+     "streams": 13
+    },
+    {
+     "date": "2026-05-20",
+     "streams": 32
+    },
+    {
+     "date": "2026-05-21",
+     "streams": 0
+    },
+    {
+     "date": "2026-05-22",
+     "streams": 20
+    },
+    {
+     "date": "2026-05-23",
+     "streams": 28
+    },
+    {
+     "date": "2026-05-24",
+     "streams": 30
+    },
+    {
+     "date": "2026-05-25",
+     "streams": 9
+    },
+    {
+     "date": "2026-05-26",
+     "streams": 14
+    },
+    {
+     "date": "2026-05-27",
+     "streams": 30
+    },
+    {
+     "date": "2026-05-28",
+     "streams": 19
+    },
+    {
+     "date": "2026-05-29",
+     "streams": 25
+    },
+    {
+     "date": "2026-05-30",
+     "streams": 47
+    },
+    {
+     "date": "2026-05-31",
+     "streams": 12
+    },
+    {
+     "date": "2026-06-01",
+     "streams": 24
+    },
+    {
+     "date": "2026-06-02",
+     "streams": 29
+    },
+    {
+     "date": "2026-06-03",
+     "streams": 15
+    },
+    {
+     "date": "2026-06-04",
+     "streams": 20
+    },
+    {
+     "date": "2026-06-05",
+     "streams": 54
+    },
+    {
+     "date": "2026-06-06",
+     "streams": 13
+    },
+    {
+     "date": "2026-06-07",
+     "streams": 25
+    },
+    {
+     "date": "2026-06-08",
+     "streams": 46
+    },
+    {
+     "date": "2026-06-09",
+     "streams": 23
+    },
+    {
+     "date": "2026-06-10",
+     "streams": 11
+    },
+    {
+     "date": "2026-06-11",
+     "streams": 35
+    },
+    {
+     "date": "2026-06-12",
+     "streams": 20
+    },
+    {
+     "date": "2026-06-13",
+     "streams": 20
+    },
+    {
+     "date": "2026-06-14",
+     "streams": 16
+    },
+    {
+     "date": "2026-06-15",
+     "streams": 8
+    },
+    {
+     "date": "2026-06-16",
+     "streams": 17
+    },
+    {
+     "date": "2026-06-17",
+     "streams": 16
+    },
+    {
+     "date": "2026-06-18",
+     "streams": 18
+    },
+    {
+     "date": "2026-06-19",
+     "streams": 24
+    },
+    {
+     "date": "2026-06-20",
+     "streams": 32
+    },
+    {
+     "date": "2026-06-21",
+     "streams": 25
+    },
+    {
+     "date": "2026-06-22",
+     "streams": 13
+    },
+    {
+     "date": "2026-06-23",
+     "streams": 17
+    },
+    {
+     "date": "2026-06-24",
+     "streams": 16
+    },
+    {
+     "date": "2026-06-25",
+     "streams": 0
+    },
+    {
+     "date": "2026-06-26",
+     "streams": 35
+    },
+    {
+     "date": "2026-06-27",
+     "streams": 21
+    },
+    {
+     "date": "2026-06-28",
+     "streams": 9
+    },
+    {
+     "date": "2026-06-29",
+     "streams": 45
+    },
+    {
+     "date": "2026-06-30",
+     "streams": 17
+    },
+    {
+     "date": "2026-07-01",
+     "streams": 14
+    },
+    {
+     "date": "2026-07-02",
+     "streams": 17
+    },
+    {
+     "date": "2026-07-03",
+     "streams": 40
+    },
+    {
+     "date": "2026-07-04",
+     "streams": 19
+    },
+    {
+     "date": "2026-07-05",
+     "streams": 13
+    },
+    {
+     "date": "2026-07-06",
+     "streams": 12
+    },
+    {
+     "date": "2026-07-07",
+     "streams": 20
+    },
+    {
+     "date": "2026-07-08",
+     "streams": 8
+    },
+    {
+     "date": "2026-07-09",
+     "streams": 19
+    },
+    {
+     "date": "2026-07-10",
+     "streams": 32
+    },
+    {
+     "date": "2026-07-11",
+     "streams": 16
+    },
+    {
+     "date": "2026-07-12",
+     "streams": 25
+    },
+    {
+     "date": "2026-07-13",
+     "streams": 15
+    },
+    {
+     "date": "2026-07-14",
+     "streams": 16
+    },
+    {
+     "date": "2026-07-15",
+     "streams": 12
+    },
+    {
+     "date": "2026-07-16",
+     "streams": 25
+    },
+    {
+     "date": "2026-07-17",
+     "streams": 60
+    },
+    {
+     "date": "2026-07-18",
+     "streams": 29
+    },
+    {
+     "date": "2026-07-19",
+     "streams": 22
+    },
+    {
+     "date": "2026-07-20",
+     "streams": 21
+    },
+    {
+     "date": "2026-07-21",
+     "streams": 11
+    },
+    {
+     "date": "2026-07-22",
+     "streams": 26
+    },
+    {
+     "date": "2026-07-23",
+     "streams": 30
+    },
+    {
+     "date": "2026-07-24",
+     "streams": 39
+    },
+    {
+     "date": "2026-07-25",
+     "streams": 49
+    },
+    {
+     "date": "2026-07-26",
+     "streams": 16
+    },
+    {
+     "date": "2026-07-27",
+     "streams": 25
+    },
+    {
+     "date": "2026-07-28",
+     "streams": 0
+    },
+    {
+     "date": "2026-07-29",
+     "streams": 36
+    },
+    {
+     "date": "2026-07-30",
+     "streams": 22
+    },
+    {
+     "date": "2026-07-31",
+     "streams": 32
+    },
+    {
+     "date": "2026-08-01",
+     "streams": 50
+    },
+    {
+     "date": "2026-08-02",
+     "streams": 25
+    },
+    {
+     "date": "2026-08-03",
+     "streams": 15
+    },
+    {
+     "date": "2026-08-04",
+     "streams": 40
+    },
+    {
+     "date": "2026-08-05",
+     "streams": 28
+    },
+    {
+     "date": "2026-08-06",
+     "streams": 48
+    },
+    {
+     "date": "2026-08-07",
+     "streams": 18
+    },
+    {
+     "date": "2026-08-08",
+     "streams": 25
+    },
+    {
+     "date": "2026-08-09",
+     "streams": 36
+    },
+    {
+     "date": "2026-08-10",
+     "streams": 26
+    },
+    {
+     "date": "2026-08-11",
+     "streams": 23
+    },
+    {
+     "date": "2026-08-12",
+     "streams": 28
+    },
+    {
+     "date": "2026-08-13",
+     "streams": 63
+    },
+    {
+     "date": "2026-08-14",
+     "streams": 30
+    },
+    {
+     "date": "2026-08-15",
+     "streams": 14
+    },
+    {
+     "date": "2026-08-16",
+     "streams": 24
+    },
+    {
+     "date": "2026-08-17",
+     "streams": 34
+    },
+    {
+     "date": "2026-08-18",
+     "streams": 8
+    },
+    {
+     "date": "2026-08-19",
+     "streams": 10
+    },
+    {
+     "date": "2026-08-20",
+     "streams": 22
+    },
+    {
+     "date": "2026-08-21",
+     "streams": 76
+    },
+    {
+     "date": "2026-08-22",
+     "streams": 21
+    },
+    {
+     "date": "2026-08-23",
+     "streams": 15
+    },
+    {
+     "date": "2026-08-24",
+     "streams": 10
+    },
+    {
+     "date": "2026-08-25",
+     "streams": 14
+    },
+    {
+     "date": "2026-08-26",
+     "streams": 28
+    },
+    {
+     "date": "2026-08-27",
+     "streams": 24
+    },
+    {
+     "date": "2026-08-28",
+     "streams": 20
+    },
+    {
+     "date": "2026-08-29",
+     "streams": 45
+    },
+    {
+     "date": "2026-08-30",
+     "streams": 8
+    },
+    {
+     "date": "2026-08-31",
+     "streams": 18
+    },
+    {
+     "date": "2026-09-01",
+     "streams": 52
+    },
+    {
+     "date": "2026-09-02",
+     "streams": 53
+    },
+    {
+     "date": "2026-09-03",
+     "streams": 29
+    },
+    {
+     "date": "2026-09-04",
+     "streams": 32
+    },
+    {
+     "date": "2026-09-05",
+     "streams": 22
+    },
+    {
+     "date": "2026-09-06",
+     "streams": 14
+    },
+    {
+     "date": "2026-09-07",
+     "streams": 13
+    },
+    {
+     "date": "2026-09-08",
+     "streams": 35
+    },
+    {
+     "date": "2026-09-09",
+     "streams": 11
+    },
+    {
+     "date": "2026-09-10",
+     "streams": 26
+    },
+    {
+     "date": "2026-09-11",
+     "streams": 38
+    },
+    {
+     "date": "2026-09-12",
+     "streams": 64
+    },
+    {
+     "date": "2026-09-13",
+     "streams": 33
+    },
+    {
+     "date": "2026-09-14",
+     "streams": 29
+    },
+    {
+     "date": "2026-09-15",
+     "streams": 20
+    },
+    {
+     "date": "2026-09-16",
+     "streams": 31
+    },
+    {
+     "date": "2026-09-17",
+     "streams": 51
+    },
+    {
+     "date": "2026-09-18",
+     "streams": 0
+    },
+    {
+     "date": "2026-09-19",
+     "streams": 31
+    },
+    {
+     "date": "2026-09-20",
+     "streams": 31
+    },
+    {
+     "date": "2026-09-21",
+     "streams": 17
+    },
+    {
+     "date": "2026-09-22",
+     "streams": 34
+    },
+    {
+     "date": "2026-09-23",
+     "streams": 29
+    },
+    {
+     "date": "2026-09-24",
+     "streams": 14
+    },
+    {
+     "date": "2026-09-25",
+     "streams": 66
+    },
+    {
+     "date": "2026-09-26",
+     "streams": 2
+    },
+    {
+     "date": "2026-09-27",
+     "streams": 34
+    },
+    {
+     "date": "2026-09-28",
+     "streams": 27
+    },
+    {
+     "date": "2026-09-29",
+     "streams": 40
+    },
+    {
+     "date": "2026-09-30",
+     "streams": 25
+    },
+    {
+     "date": "2026-10-01",
+     "streams": 0
+    },
+    {
+     "date": "2026-10-02",
+     "streams": 48
+    },
+    {
+     "date": "2026-10-03",
+     "streams": 39
+    },
+    {
+     "date": "2026-10-04",
+     "streams": 51
+    },
+    {
+     "date": "2026-10-05",
+     "streams": 22
+    },
+    {
+     "date": "2026-10-06",
+     "streams": 25
+    },
+    {
+     "date": "2026-10-07",
+     "streams": 33
+    },
+    {
+     "date": "2026-10-08",
+     "streams": 13
+    },
+    {
+     "date": "2026-10-09",
+     "streams": 44
+    },
+    {
+     "date": "2026-10-10",
+     "streams": 26
+    },
+    {
+     "date": "2026-10-11",
+     "streams": 24
+    },
+    {
+     "date": "2026-10-12",
+     "streams": 25
+    },
+    {
+     "date": "2026-10-13",
+     "streams": 15
+    },
+    {
+     "date": "2026-10-14",
+     "streams": 18
+    },
+    {
+     "date": "2026-10-15",
+     "streams": 14
+    },
+    {
+     "date": "2026-10-16",
+     "streams": 21
+    },
+    {
+     "date": "2026-10-17",
+     "streams": 22
+    },
+    {
+     "date": "2026-10-18",
+     "streams": 23
+    },
+    {
+     "date": "2026-10-19",
+     "streams": 47
+    },
+    {
+     "date": "2026-10-20",
+     "streams": 16
+    },
+    {
+     "date": "2026-10-21",
+     "streams": 43
+    },
+    {
+     "date": "2026-10-22",
+     "streams": 29
+    },
+    {
+     "date": "2026-10-23",
+     "streams": 4
+    },
+    {
+     "date": "2026-10-24",
+     "streams": 38
+    },
+    {
+     "date": "2026-10-25",
+     "streams": 19
+    },
+    {
+     "date": "2026-10-26",
+     "streams": 37
+    },
+    {
+     "date": "2026-10-27",
+     "streams": 36
+    },
+    {
+     "date": "2026-10-28",
+     "streams": 19
+    },
+    {
+     "date": "2026-10-29",
+     "streams": 29
+    },
+    {
+     "date": "2026-10-30",
+     "streams": 50
+    },
+    {
+     "date": "2026-10-31",
+     "streams": 31
+    },
+    {
+     "date": "2026-11-01",
+     "streams": 19
+    },
+    {
+     "date": "2026-11-02",
+     "streams": 16
+    },
+    {
+     "date": "2026-11-03",
+     "streams": 32
+    },
+    {
+     "date": "2026-11-04",
+     "streams": 51
+    },
+    {
+     "date": "2026-11-05",
+     "streams": 34
+    },
+    {
+     "date": "2026-11-06",
+     "streams": 38
+    },
+    {
+     "date": "2026-11-07",
+     "streams": 39
+    },
+    {
+     "date": "2026-11-08",
+     "streams": 22
+    },
+    {
+     "date": "2026-11-09",
+     "streams": 35
+    },
+    {
+     "date": "2026-11-10",
+     "streams": 20
+    },
+    {
+     "date": "2026-11-11",
+     "streams": 28
+    },
+    {
+     "date": "2026-11-12",
+     "streams": 52
+    },
+    {
+     "date": "2026-11-13",
+     "streams": 33
+    },
+    {
+     "date": "2026-11-14",
+     "streams": 48
+    },
+    {
+     "date": "2026-11-15",
+     "streams": 12
+    },
+    {
+     "date": "2026-11-16",
+     "streams": 38
+    },
+    {
+     "date": "2026-11-17",
+     "streams": 27
+    },
+    {
+     "date": "2026-11-18",
+     "streams": 41
+    },
+    {
+     "date": "2026-11-19",
+     "streams": 37
+    },
+    {
+     "date": "2026-11-20",
+     "streams": 38
+    },
+    {
+     "date": "2026-11-21",
+     "streams": 35
+    },
+    {
+     "date": "2026-11-22",
+     "streams": 20
+    },
+    {
+     "date": "2026-11-23",
+     "streams": 24
+    },
+    {
+     "date": "2026-11-24",
+     "streams": 29
+    },
+    {
+     "date": "2026-11-25",
+     "streams": 52
+    },
+    {
+     "date": "2026-11-26",
+     "streams": 15
+    },
+    {
+     "date": "2026-11-27",
+     "streams": 58
+    },
+    {
+     "date": "2026-11-28",
+     "streams": 25
+    },
+    {
+     "date": "2026-11-29",
+     "streams": 29
+    },
+    {
+     "date": "2026-11-30",
+     "streams": 19
+    }
+   ],
+   "first_stream": {
+    "date": "2026-01-02",
+    "time": "08:58",
+    "track": "Electric Summer",
+    "artist": "Lumith Orchard"
+   },
+   "top_day": {
+    "date": "2026-01-16",
+    "streams": 116,
+    "minutes": 360
+   },
+   "longest_run": {
+    "days": 60,
+    "start": "2026-10-02",
+    "end": "2026-11-30"
+   },
+   "top_tracks": [
+    {
+     "track": "Northern Rivers",
+     "artist": "Velvet Ithzin",
+     "streams": 87,
+     "first_heard": "2026-09-22"
+    },
+    {
+     "track": "Glass Postcards",
+     "artist": "Veypolkes Motel",
+     "streams": 74,
+     "first_heard": "2025-02-24"
+    },
+    {
+     "track": "Slow Shadows",
+     "artist": "Dravelnar Motel",
+     "streams": 72,
+     "first_heard": "2024-06-06"
+    },
+    {
+     "track": "Electric Fireflies",
+     "artist": "Quavel Choir",
+     "streams": 65,
+     "first_heard": "2024-07-10"
+    },
+    {
+     "track": "Late Gardens",
+     "artist": "The Umenar Tide",
+     "streams": 55,
+     "first_heard": "2025-08-26"
+    }
+   ],
+   "top_artists": [
+    {
+     "artist": "Quavel Choir",
+     "streams": 178,
+     "minutes": 516,
+     "share": 0.0189,
+     "top_track": "Electric Fireflies",
+     "first_heard": "2024-07-01",
+     "cumulative": [
+      14,
+      36,
+      50,
+      54,
+      61,
+      61,
+      78,
+      100,
+      121,
+      151,
+      178
+     ]
+    },
+    {
+     "artist": "Velvet Ithzin",
+     "streams": 169,
+     "minutes": 638,
+     "share": 0.0179,
+     "top_track": "Northern Rivers",
+     "first_heard": "2026-09-21",
+     "cumulative": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      25,
+      122,
+      169
+     ]
+    },
+    {
+     "artist": "Veypolkes Motel",
+     "streams": 161,
+     "minutes": 590,
+     "share": 0.0171,
+     "top_track": "Glass Postcards",
+     "first_heard": "2025-02-24",
+     "cumulative": [
+      8,
+      16,
+      30,
+      34,
+      36,
+      38,
+      64,
+      104,
+      120,
+      130,
+      161
+     ]
+    },
+    {
+     "artist": "Velith",
+     "streams": 157,
+     "minutes": 468,
+     "share": 0.0167,
+     "top_track": "Paper Postcards",
+     "first_heard": "2025-11-12",
+     "cumulative": [
+      25,
+      47,
+      61,
+      85,
+      114,
+      130,
+      134,
+      137,
+      138,
+      146,
+      157
+     ]
+    },
+    {
+     "artist": "Elaono",
+     "streams": 138,
+     "minutes": 443,
+     "share": 0.0146,
+     "top_track": "Second Shadows",
+     "first_heard": "2024-07-29",
+     "cumulative": [
+      19,
+      25,
+      38,
+      44,
+      56,
+      63,
+      84,
+      104,
+      129,
+      133,
+      138
+     ]
+    }
+   ],
+   "monthly": [
+    {
+     "month": "2026-01",
+     "minutes": 3698,
+     "streams": 1150
+    },
+    {
+     "month": "2026-02",
+     "minutes": 2720,
+     "streams": 833
+    },
+    {
+     "month": "2026-03",
+     "minutes": 3051,
+     "streams": 933
+    },
+    {
+     "month": "2026-04",
+     "minutes": 2364,
+     "streams": 729
+    },
+    {
+     "month": "2026-05",
+     "minutes": 2678,
+     "streams": 819
+    },
+    {
+     "month": "2026-06",
+     "minutes": 2190,
+     "streams": 664
+    },
+    {
+     "month": "2026-07",
+     "minutes": 2353,
+     "streams": 721
+    },
+    {
+     "month": "2026-08",
+     "minutes": 2779,
+     "streams": 846
+    },
+    {
+     "month": "2026-09",
+     "minutes": 2944,
+     "streams": 903
+    },
+    {
+     "month": "2026-10",
+     "minutes": 2849,
+     "streams": 861
+    },
+    {
+     "month": "2026-11",
+     "minutes": 3179,
+     "streams": 966
+    }
+   ],
+   "clock": [
+    [
+     45,
+     17,
+     0,
+     0,
+     0,
+     3,
+     28,
+     50,
+     106,
+     85,
+     72,
+     82,
+     86,
+     30,
+     25,
+     56,
+     99,
+     60,
+     55,
+     85,
+     55,
+     47,
+     71,
+     37
+    ],
+    [
+     62,
+     15,
+     7,
+     0,
+     0,
+     11,
+     19,
+     65,
+     86,
+     93,
+     58,
+     50,
+     89,
+     96,
+     32,
+     48,
+     45,
+     69,
+     112,
+     82,
+     26,
+     38,
+     44,
+     53
+    ],
+    [
+     18,
+     18,
+     0,
+     0,
+     0,
+     6,
+     21,
+     88,
+     78,
+     60,
+     79,
+     33,
+     66,
+     71,
+     116,
+     64,
+     83,
+     117,
+     147,
+     100,
+     57,
+     52,
+     67,
+     48
+    ],
+    [
+     17,
+     8,
+     11,
+     0,
+     0,
+     9,
+     24,
+     63,
+     133,
+     104,
+     76,
+     44,
+     28,
+     34,
+     63,
+     87,
+     87,
+     59,
+     54,
+     24,
+     48,
+     105,
+     53,
+     75
+    ],
+    [
+     34,
+     9,
+     10,
+     0,
+     0,
+     27,
+     28,
+     55,
+     162,
+     73,
+     86,
+     65,
+     115,
+     49,
+     78,
+     85,
+     115,
+     130,
+     126,
+     116,
+     80,
+     89,
+     133,
+     79
+    ],
+    [
+     141,
+     75,
+     64,
+     24,
+     5,
+     0,
+     8,
+     39,
+     14,
+     37,
+     95,
+     131,
+     57,
+     83,
+     68,
+     76,
+     51,
+     83,
+     79,
+     67,
+     94,
+     131,
+     71,
+     74
+    ],
+    [
+     31,
+     42,
+     38,
+     5,
+     1,
+     0,
+     7,
+     12,
+     57,
+     28,
+     61,
+     83,
+     74,
+     43,
+     42,
+     47,
+     88,
+     35,
+     68,
+     76,
+     79,
+     52,
+     51,
+     105
+    ]
+   ],
+   "completion": {
+    "total_plays": 10417,
+    "real_listen_rate": 0.9048,
+    "skip_rate": 0.1757,
+    "completion_rate": 0.7847
+   }
+  }
+ ]
+}

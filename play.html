@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soundprint: a year of listening you can play</title>
+<meta name="description" content="A year of music listening as a playable story: guess, scratch, flip and spin your way through it.">
+<meta name="theme-color" content="#FF5A36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FF5A36'/%3E%3Cg fill='none' stroke='%2314110F' stroke-width='2.4'%3E%3Ccircle cx='16' cy='16' r='11'/%3E%3Ccircle cx='17' cy='16' r='6.5'/%3E%3C/g%3E%3Ccircle cx='17.5' cy='16' r='2.4' fill='%2314110F'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bricolage-grotesque@6.0.1/latin-800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-mono@6.0.1/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-mono@6.0.1/latin-700.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<button class="side side-back" data-do="back" aria-label="Previous slide" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+<main id="stage" class="stage" data-slide="cover">
+  <div id="slides" class="slides"><p id="status" class="status" role="status">Warming up the press…</p></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="chrome chrome-top">
+    <div id="segments" class="segments" aria-hidden="true"></div>
+    <div class="row">
+      <button class="icon" data-do="close" aria-label="Back to the cover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <span class="gap"></span>
+      <button class="icon" data-do="sound" aria-label="Sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h4l5 4.5V5L8 9.5z"/><path class="if-on" d="M16.5 9a4.5 4.5 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="if-off" d="m16.500 9.500 5 5m0-5-5 5"/></svg></button>
+      <button class="icon" data-do="toggle" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="if-playing" d="M8.500 5v14M15.500 5v14"/><path class="if-paused solid" d="M7 4.500v15l13-7.500z"/></svg></button>
+    </div>
+  </div>
+  <div class="chrome chrome-bottom">
+    <button class="icon nav" data-do="back" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+    <button class="count" data-do="info"><b aria-hidden="true">i</b> How we counted</button>
+    <button class="icon nav" data-do="next" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+  </div>
+  <p id="sample" class="sample" hidden>Sample data</p>
+  <p id="live" class="sr" aria-live="polite"></p>
+</main>
+<button class="side side-next" data-do="next" aria-label="Next slide" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+<p class="keys" aria-hidden="true"><kbd>←</kbd> <kbd>→</kbd> move &nbsp; <kbd>space</kbd> pause &nbsp; <kbd>R</kbd> again</p>
+
+<dialog id="sheet" class="sheet" aria-labelledby="sheet-title">
+  <h2 id="sheet-title"></h2>
+  <div id="sheet-body"></div>
+  <div class="actions" id="sheet-actions"></div>
+</dialog>
+<noscript><p class="status">Soundprint is a playable story, so it needs JavaScript.</p></noscript>
+</body>
+</html>
